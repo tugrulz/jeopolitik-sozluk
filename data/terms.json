@@ -1,0 +1,2780 @@
+{
+ "version": 1,
+ "terms": [
+  {
+   "slug": "montro-sozlesmesi",
+   "term": {
+    "tr": "Montrö Sözleşmesi",
+    "en": "Montreux Convention"
+   },
+   "category": "treaty",
+   "definition": {
+    "tr": "20 Temmuz 1936'da İsviçre'nin Montreux kentinde imzalanan sözleşme, İstanbul ve Çanakkale boğazlarıyla Marmara Denizi'nden oluşan Türk Boğazları'nın geçiş rejimini düzenler. Barış zamanında ticaret gemilerine serbest geçiş tanır; Karadeniz'e kıyıdaş olmayan devletlerin savaş gemileri için tonaj, kalış süresi ve ön bildirim sınırlamaları getirir. Türkiye'ye savaş halinde veya savaş tehdidi altında geçişi kısıtlama yetkisi verir. Sözleşme, 1923 Lozan'da kabul edilen ve boğazları silahsızlandıran önceki rejimin yerini almıştır.",
+    "en": "Signed on 20 July 1936 at Montreux, Switzerland, the convention governs passage through the Turkish Straits: the Bosporus, the Sea of Marmara and the Dardanelles. It guarantees free passage for merchant ships in peacetime and limits warships of non-Black Sea states by tonnage, time spent and prior notification. Turkey may restrict passage in wartime or when it considers itself threatened by war. It replaced the straits regime of the 1923 Lausanne settlement, which had demilitarised the straits under an international commission."
+   },
+   "map": {
+    "highlight": [
+     "Turkey"
+    ],
+    "context": [
+     "Bulgaria",
+     "Greece",
+     "Romania",
+     "Ukraine",
+     "Russia",
+     "Georgia"
+    ],
+    "points": [
+     {
+      "lon": 29.0,
+      "lat": 41.1,
+      "label": "İstanbul"
+     },
+     {
+      "lon": 26.4,
+      "lat": 40.15,
+      "label": "Çanakkale"
+     },
+     {
+      "lon": 6.91,
+      "lat": 46.43,
+      "label": "Montreux"
+     }
+    ],
+    "bbox": [
+     4,
+     36,
+     46,
+     50
+    ]
+   },
+   "related": [
+    "bogazlar",
+    "lozan-antlasmasi",
+    "transit-gecis"
+   ],
+   "sources": [
+    {
+     "label": "Montreux Convention (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Montreux_Convention_Regarding_the_Regime_of_the_Straits"
+    },
+    {
+     "label": "Montrö Boğazlar Sözleşmesi (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Montrö_Boğazlar_Sözleşmesi"
+    }
+   ]
+  },
+  {
+   "slug": "lozan-antlasmasi",
+   "term": {
+    "tr": "Lozan Antlaşması",
+    "en": "Treaty of Lausanne (1923)"
+   },
+   "category": "treaty",
+   "definition": {
+    "tr": "24 Temmuz 1923'te Lozan'da Türkiye ile İngiliz İmparatorluğu, Fransa, İtalya, Japonya, Yunanistan, Romanya ve Sırp-Hırvat-Sloven Devleti arasında imzalanan barış antlaşmasıdır. Sevr Antlaşması'nın yerini almış, modern Türkiye'nin sınırlarını büyük ölçüde belirlemiş ve kapitülasyonları kaldırmıştır. Boğazların silahsızlandırılmasını ve uluslararası denetimini öngörmüş, bu hükümler 1936'da Montrö ile değiştirilmiştir. Musul sınırı sonradan 1926'da ayrıca çözülmüştür.",
+    "en": "Signed at Lausanne on 24 July 1923 between Turkey and the British Empire, France, Italy, Japan, Greece, Romania and the Kingdom of Serbs, Croats and Slovenes, this peace treaty superseded the Treaty of Sèvres. It largely set the borders of modern Turkey and ended the capitulations. It demilitarised the straits under international supervision, provisions later replaced by the Montreux Convention of 1936. The Mosul question was settled separately in 1926."
+   },
+   "map": {
+    "highlight": [
+     "Turkey"
+    ],
+    "context": [
+     "Greece",
+     "Bulgaria",
+     "Syria",
+     "Iraq"
+    ],
+    "points": [
+     {
+      "lon": 6.63,
+      "lat": 46.52,
+      "label": "Lausanne"
+     }
+    ],
+    "bbox": [
+     0,
+     34,
+     46,
+     50
+    ]
+   },
+   "related": [
+    "sevr-antlasmasi",
+    "montro-sozlesmesi",
+    "ege-uyusmazliklari"
+   ],
+   "sources": [
+    {
+     "label": "Treaty of Lausanne (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Treaty_of_Lausanne"
+    },
+    {
+     "label": "Lozan Antlaşması (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Lozan_Antlaşması"
+    }
+   ]
+  },
+  {
+   "slug": "sevr-antlasmasi",
+   "term": {
+    "tr": "Sevr Antlaşması",
+    "en": "Treaty of Sèvres"
+   },
+   "category": "treaty",
+   "definition": {
+    "tr": "10 Ağustos 1920'de Paris yakınındaki Sèvres'de Osmanlı hükümeti ile İtilaf Devletleri arasında imzalanan antlaşmadır. Osmanlı topraklarının büyük bölümünün paylaşılmasını, boğazların uluslararası denetimini ve Doğu Anadolu'da bir Ermenistan sınırının ABD Başkanı Wilson'ın hakemliğiyle belirlenmesini öngörüyordu. Ankara'daki Türkiye Büyük Millet Meclisi hükümeti antlaşmayı tanımadı; antlaşma yürürlüğe girmedi ve 1923'te Lozan Antlaşması ile değiştirildi.",
+    "en": "Signed on 10 August 1920 at Sèvres near Paris between the Ottoman government and the Allied powers, the treaty provided for partitioning much of the Ottoman Empire, international control of the straits, and an Armenian boundary in eastern Anatolia to be arbitrated by US President Wilson. The nationalist government in Ankara rejected it. It never entered into force and was replaced by the Treaty of Lausanne in 1923."
+   },
+   "map": {
+    "highlight": [
+     "Turkey"
+    ],
+    "context": [
+     "Greece",
+     "Armenia",
+     "Syria",
+     "Iraq"
+    ],
+    "points": [
+     {
+      "lon": 2.21,
+      "lat": 48.82,
+      "label": "Sèvres"
+     }
+    ],
+    "bbox": [
+     0,
+     34,
+     46,
+     50
+    ]
+   },
+   "related": [
+    "lozan-antlasmasi",
+    "sykes-picot-anlasmasi",
+    "kurt-bolgeleri"
+   ],
+   "sources": [
+    {
+     "label": "Treaty of Sèvres (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Treaty_of_S%C3%A8vres"
+    },
+    {
+     "label": "Sevr Antlaşması (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Sevr_Antlaşması"
+    }
+   ]
+  },
+  {
+   "slug": "unclos",
+   "term": {
+    "tr": "BM Deniz Hukuku Sözleşmesi (UNCLOS)",
+    "en": "UN Convention on the Law of the Sea (UNCLOS)"
+   },
+   "category": "treaty",
+   "definition": {
+    "tr": "1982'de Montego Bay'de imzaya açılan ve 16 Kasım 1994'te yürürlüğe giren sözleşme, deniz yetki alanlarını düzenler: karasuları, bitişik bölge, münhasır ekonomik bölge, kıta sahanlığı ve uluslararası boğazlardan transit geçiş. Çok sayıda devlet taraf olsa da Türkiye ve ABD gibi bazı devletler taraf değildir. Türkiye, sözleşmenin kendisini bağlamadığını ve özellikle Ege'de hakkaniyet ilkesinin gözetilmesi gerektiğini savunur.",
+    "en": "Opened for signature at Montego Bay in 1982 and in force since 16 November 1994, the convention sets out maritime zones: territorial sea, contiguous zone, exclusive economic zone, continental shelf, and transit passage through international straits. A large majority of states are parties, but some, including Turkey and the United States, are not. Turkey holds that the treaty does not bind it and that equity must be applied, particularly in the Aegean."
+   },
+   "map": {
+    "points": [
+     {
+      "lon": -77.1,
+      "lat": 18.4,
+      "label": "Montego Bay"
+     }
+    ],
+    "bbox": [
+     -180,
+     -60,
+     180,
+     80
+    ]
+   },
+   "related": [
+    "mey",
+    "kita-sahanligi",
+    "karasulari",
+    "transit-gecis"
+   ],
+   "sources": [
+    {
+     "label": "UNCLOS text (United Nations)",
+     "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf"
+    },
+    {
+     "label": "UNCLOS (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/United_Nations_Convention_on_the_Law_of_the_Sea"
+    }
+   ]
+  },
+  {
+   "slug": "schengen",
+   "term": {
+    "tr": "Schengen Bölgesi",
+    "en": "Schengen Area"
+   },
+   "category": "treaty",
+   "definition": {
+    "tr": "1985'te Lüksemburg'un Schengen köyünde imzalanan anlaşma ve 1990 Uygulama Sözleşmesi ile oluşan, üye devletler arasında iç sınır denetimlerini kaldıran bölgedir. 2025 itibarıyla 29 devleti kapsar: AB üyelerinin çoğu ile İzlanda, Lihtenştayn, Norveç ve İsviçre. Kıbrıs ve İrlanda AB üyesi olmasına rağmen bölgede değildir. Üyeler ortak bir dış sınır ve ortak kısa süreli vize politikası uygular; olağanüstü durumlarda geçici sınır denetimi getirebilir.",
+    "en": "Created by the 1985 Schengen Agreement, signed in the Luxembourg village of Schengen, and the 1990 Implementing Convention, the area abolishes internal border checks among participating states. As of 2025 it covers 29 countries: most EU members plus Iceland, Liechtenstein, Norway and Switzerland. Cyprus and Ireland are EU members outside the area. Members share an external border and a common short-stay visa policy, and may temporarily reintroduce checks in exceptional circumstances."
+   },
+   "map": {
+    "highlight": [
+     "Austria",
+     "Belgium",
+     "Bulgaria",
+     "Croatia",
+     "Czechia",
+     "Denmark",
+     "Estonia",
+     "Finland",
+     "France",
+     "Germany",
+     "Greece",
+     "Hungary",
+     "Iceland",
+     "Italy",
+     "Latvia",
+     "Liechtenstein",
+     "Lithuania",
+     "Luxembourg",
+     "Malta",
+     "Netherlands",
+     "Norway",
+     "Poland",
+     "Portugal",
+     "Romania",
+     "Slovakia",
+     "Slovenia",
+     "Spain",
+     "Sweden",
+     "Switzerland"
+    ],
+    "points": [
+     {
+      "lon": 6.37,
+      "lat": 49.47,
+      "label": "Schengen"
+     }
+    ],
+    "bbox": [
+     -25,
+     34,
+     45,
+     72
+    ]
+   },
+   "related": [
+    "enklav-eksklav",
+    "tampon-bolge"
+   ],
+   "sources": [
+    {
+     "label": "Schengen Area (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Schengen_Area"
+    },
+    {
+     "label": "Schengen Bölgesi (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Schengen_Bölgesi"
+    }
+   ]
+  },
+  {
+   "slug": "vestfalya-baris",
+   "term": {
+    "tr": "Vestfalya Barışı",
+    "en": "Peace of Westphalia"
+   },
+   "category": "treaty",
+   "definition": {
+    "tr": "1648'de Münster ve Osnabrück'te imzalanan antlaşmalar, Otuz Yıl Savaşları'nı sona erdirdi. Sonraki yüzyıllarda Vestfalya, devlet egemenliği ve iç işlerine karışmama ilkesine dayalı uluslararası düzenin başlangıcı sayıldı. Tarihçiler bu yorumun fazla basit olduğunu, devletler sisteminin daha kademeli oluştuğunu da belirtir.",
+    "en": "The treaties signed at Münster and Osnabrück in 1648 ended the Thirty Years' War. In later centuries Westphalia came to be seen as the origin of an international order based on state sovereignty and non-interference. Historians note that this reading is simplified and that the state system emerged more gradually."
+   },
+   "map": {
+    "highlight": [
+     "Germany"
+    ],
+    "context": [
+     "France",
+     "Sweden",
+     "Austria",
+     "Netherlands"
+    ],
+    "points": [
+     {
+      "lon": 7.63,
+      "lat": 51.96,
+      "label": "Münster"
+     },
+     {
+      "lon": 8.05,
+      "lat": 52.28,
+      "label": "Osnabrück"
+     }
+    ],
+    "bbox": [
+     -5,
+     45,
+     25,
+     60
+    ]
+   },
+   "related": [
+    "balkanlasma",
+    "nufuz-alani",
+    "denge-siyaseti"
+   ],
+   "sources": [
+    {
+     "label": "Peace of Westphalia (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Peace_of_Westphalia"
+    },
+    {
+     "label": "Vestfalya Antlaşması (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Vestfalya_Antlaşması"
+    }
+   ]
+  },
+  {
+   "slug": "antarktika-antlasmasi",
+   "term": {
+    "tr": "Antarktika Antlaşması",
+    "en": "Antarctic Treaty"
+   },
+   "category": "treaty",
+   "definition": {
+    "tr": "1 Aralık 1959'da Washington'da on iki devlet tarafından imzalanan ve 1961'de yürürlüğe giren antlaşma, 60° güney enleminin güneyini barışçıl amaçlara ve bilimsel işbirliğine ayırır. Askeri faaliyetleri yasaklar, mevcut toprak iddialarını dondurur ve yenilerinin ileri sürülmesini engeller. Yedi devlet iddialarını sürdürür; çoğu devlet bu iddiaları tanımaz.",
+    "en": "Signed in Washington on 1 December 1959 by twelve states and in force since 1961, the treaty reserves the area south of 60°S for peaceful purposes and scientific cooperation. It prohibits military activity, freezes existing territorial claims and bars new ones. Seven states maintain claims, which most other states do not recognise."
+   },
+   "map": {
+    "highlight": [
+     "Antarctica"
+    ],
+    "bbox": [
+     -180,
+     -90,
+     180,
+     -55
+    ]
+   },
+   "related": [
+    "dondurulmus-catisma",
+    "svalbard-antlasmasi"
+   ],
+   "sources": [
+    {
+     "label": "Antarctic Treaty System (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Antarctic_Treaty_System"
+    },
+    {
+     "label": "Antarctic Treaty text (ATS)",
+     "url": "https://www.ats.aq/e/antarctictreaty.html"
+    }
+   ]
+  },
+  {
+   "slug": "sykes-picot-anlasmasi",
+   "term": {
+    "tr": "Sykes-Picot Anlaşması",
+    "en": "Sykes–Picot Agreement"
+   },
+   "category": "treaty",
+   "definition": {
+    "tr": "1916'da Birleşik Krallık ile Fransa'nın, Rusya'nın onayıyla yaptığı ve Osmanlı'nın Arap vilayetlerini nüfuz bölgelerine ayıran gizli anlaşmadır; adını diplomatlar Mark Sykes ve François Georges-Picot'tan alır. 1917'de Bolşevikler tarafından açıklanmıştır. Bugünkü Orta Doğu sınırları bu anlaşmanın birebir sonucu değildir; sınırlar sonraki barış düzenlemeleri ve manda rejimleriyle şekillenmiştir, ancak anlaşma dış güçlerce çizilen sınırların simgesi olarak anılır.",
+    "en": "A secret 1916 agreement between the United Kingdom and France, with Russian assent, divided the Ottoman Empire's Arab provinces into spheres of influence; it is named after the diplomats Mark Sykes and François Georges-Picot. The Bolsheviks published it in 1917. Today's borders are not a direct result of it, as they were shaped by later settlements and the mandate system, yet it remains a symbol of externally drawn boundaries in the region."
+   },
+   "map": {
+    "highlight": [
+     "Syria",
+     "Iraq",
+     "Lebanon",
+     "Jordan",
+     "Israel",
+     "Palestine"
+    ],
+    "context": [
+     "Turkey"
+    ],
+    "bbox": [
+     25,
+     27,
+     50,
+     42
+    ]
+   },
+   "related": [
+    "nufuz-alani",
+    "sevr-antlasmasi",
+    "lozan-antlasmasi"
+   ],
+   "sources": [
+    {
+     "label": "Sykes–Picot Agreement (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Sykes%E2%80%93Picot_Agreement"
+    },
+    {
+     "label": "Sykes-Picot Antlaşması (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Sykes-Picot_Antlaşması"
+    }
+   ]
+  },
+  {
+   "slug": "svalbard-antlasmasi",
+   "term": {
+    "tr": "Svalbard Antlaşması",
+    "en": "Svalbard Treaty"
+   },
+   "category": "treaty",
+   "definition": {
+    "tr": "9 Şubat 1920'de Paris'te imzalanan antlaşma, Svalbard takımadaları üzerindeki Norveç egemenliğini tanır. Buna karşılık imzacı devletlerin vatandaşlarına bölgede eşit ekonomik faaliyet hakkı verir ve bölgenin savaş amaçlı kullanılmamasını öngörür. Antlaşma 1925'te yürürlüğe girmiştir.",
+    "en": "Signed in Paris on 9 February 1920, the treaty recognises Norwegian sovereignty over the Svalbard archipelago. In return, nationals of the signatory states have equal rights to engage in economic activities there, and the territory may not be used for warlike purposes. It entered into force in 1925."
+   },
+   "map": {
+    "highlight": [
+     "Norway"
+    ],
+    "context": [
+     "Russia",
+     "Finland",
+     "Sweden",
+     "Iceland",
+     "Greenland"
+    ],
+    "points": [
+     {
+      "lon": 15.6,
+      "lat": 78.2,
+      "label": "Svalbard"
+     }
+    ],
+    "bbox": [
+     -10,
+     66,
+     45,
+     83
+    ]
+   },
+   "related": [
+    "antarktika-antlasmasi",
+    "kuzey-deniz-yolu",
+    "mey"
+   ],
+   "sources": [
+    {
+     "label": "Svalbard Treaty (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Svalbard_Treaty"
+    },
+    {
+     "label": "Svalbard Antlaşması (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Svalbard_Antlaşması"
+    }
+   ]
+  },
+  {
+   "slug": "tampon-bolge",
+   "term": {
+    "tr": "Tampon bölge",
+    "en": "Buffer zone"
+   },
+   "category": "concept",
+   "definition": {
+    "tr": "Tampon bölge, birbirine rakip veya düşman güçleri ayırarak doğrudan çatışma riskini azaltmak amacıyla oluşturulan alan ya da devlettir. Askeri olarak silahsızlandırılmış kuşaklar (Kore Yarımadası'ndaki DMZ gibi), BM gözetimindeki ara bölgeler (Kıbrıs'taki ara bölge) veya tarihsel olarak iki imparatorluk arasında kalan devletler (19. yüzyılda Afganistan) bu kavramla anılır.",
+    "en": "A buffer zone is an area or state that separates rival or hostile powers in order to reduce the risk of direct confrontation. Examples include demilitarised strips such as the Korean DMZ, UN-patrolled zones such as the one in Cyprus, and states historically lying between two empires, such as Afghanistan in the nineteenth century."
+   },
+   "map": {
+    "highlight": [
+     "Afghanistan"
+    ],
+    "context": [
+     "North Korea",
+     "South Korea",
+     "Cyprus",
+     "N. Cyprus"
+    ],
+    "points": [
+     {
+      "lon": 126.68,
+      "lat": 37.96,
+      "label": "Panmunjom"
+     },
+     {
+      "lon": 33.36,
+      "lat": 35.17,
+      "label": "Lefkoşa/Nicosia"
+     }
+    ],
+    "bbox": [
+     20,
+     25,
+     135,
+     50
+    ]
+   },
+   "related": [
+    "dondurulmus-catisma",
+    "nufuz-alani",
+    "kibris"
+   ],
+   "sources": [
+    {
+     "label": "Buffer state (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Buffer_state"
+    },
+    {
+     "label": "Tampon devlet (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Tampon_devlet"
+    }
+   ]
+  },
+  {
+   "slug": "mey",
+   "term": {
+    "tr": "Münhasır ekonomik bölge (MEB)",
+    "en": "Exclusive economic zone (EEZ)"
+   },
+   "category": "concept",
+   "definition": {
+    "tr": "BM Deniz Hukuku Sözleşmesi'ne göre kıyı devleti, esas hatlardan ölçülen 200 deniz miline kadar olan bölgede canlı ve cansız doğal kaynaklar üzerinde egemen haklara sahiptir. Diğer devletler seyrüsefer ve üstten uçuş serbestisini korur. Kıyıların birbirine 400 deniz milinden yakın olduğu yerlerde bölgeler örtüşür ve sınırlandırma anlaşmazlıkların konusu olur. Harita, bu tür örtüşmelerin yaşandığı Doğu Akdeniz'i gösterir.",
+    "en": "Under UNCLOS, a coastal state has sovereign rights over living and non-living natural resources in the zone extending up to 200 nautical miles from its baselines. Other states keep freedom of navigation and overflight. Where coasts lie less than 400 nautical miles apart the zones overlap, and delimitation becomes a matter of negotiation or dispute. The map shows the Eastern Mediterranean, where such overlaps occur."
+   },
+   "map": {
+    "highlight": [
+     "Greece",
+     "Turkey",
+     "Cyprus"
+    ],
+    "context": [
+     "Egypt",
+     "Libya",
+     "Israel",
+     "Lebanon",
+     "Syria",
+     "N. Cyprus"
+    ],
+    "bbox": [
+     18,
+     30,
+     38,
+     42
+    ]
+   },
+   "related": [
+    "kita-sahanligi",
+    "karasulari",
+    "unclos",
+    "mavi-vatan"
+   ],
+   "sources": [
+    {
+     "label": "Exclusive economic zone (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Exclusive_economic_zone"
+    },
+    {
+     "label": "Münhasır ekonomik bölge (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Münhasır_ekonomik_bölge"
+    }
+   ]
+  },
+  {
+   "slug": "kita-sahanligi",
+   "term": {
+    "tr": "Kıta sahanlığı",
+    "en": "Continental shelf"
+   },
+   "category": "concept",
+   "definition": {
+    "tr": "Hukuki anlamda kıta sahanlığı, kıyı devletinin kara ülkesinin doğal uzantısı olarak denizin altındaki, kaynakların araştırılması ve işletilmesi için egemen haklara sahip olduğu deniz yatağı ve toprak altıdır. UNCLOS'a göre en az 200 deniz miline kadar uzanır. 1969 Kuzey Denizi Kıta Sahanlığı davalarında Uluslararası Adalet Divanı doğal uzantı ve hakkaniyet ilkelerine vurgu yapmıştır. Adaların kıta sahanlığı doğurup doğurmayacağı, Ege ve Doğu Akdeniz uyuşmazlıklarının merkezindedir.",
+    "en": "Legally, a state's continental shelf is the seabed and subsoil that is the natural prolongation of its land territory, over which it holds sovereign rights to explore and exploit resources. Under UNCLOS it extends to at least 200 nautical miles. In the 1969 North Sea Continental Shelf cases the International Court of Justice emphasised natural prolongation and equitable principles. Whether islands generate a continental shelf is central to the Aegean and Eastern Mediterranean disputes."
+   },
+   "map": {
+    "highlight": [
+     "Norway",
+     "Denmark",
+     "Germany",
+     "Netherlands",
+     "United Kingdom"
+    ],
+    "bbox": [
+     -8,
+     50,
+     12,
+     63
+    ]
+   },
+   "related": [
+    "mey",
+    "karasulari",
+    "ege-uyusmazliklari",
+    "unclos"
+   ],
+   "sources": [
+    {
+     "label": "Continental shelf (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Continental_shelf"
+    },
+    {
+     "label": "Kıta sahanlığı (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Kıta_sahanlığı"
+    }
+   ]
+  },
+  {
+   "slug": "karasulari",
+   "term": {
+    "tr": "Karasuları",
+    "en": "Territorial sea"
+   },
+   "category": "concept",
+   "definition": {
+    "tr": "Karasuları, kıyı devletinin egemenliğinin kara ülkesinin ötesinde denize uzandığı kuşaktır. UNCLOS'a göre genişliği esas hatlardan en çok 12 deniz mili olabilir; yabancı gemiler zarar vermeyen geçiş hakkına sahiptir. Ege'de hem Yunanistan hem Türkiye 6 deniz mili uygular; Yunanistan 12 mile çıkarma hakkını saklı tuttuğunu, Türkiye ise tek taraflı bir genişletmeyi kabul etmeyeceğini belirtir.",
+    "en": "The territorial sea is the belt in which a coastal state's sovereignty extends beyond its land territory. Under UNCLOS it may extend to at most 12 nautical miles from the baselines, and foreign ships enjoy the right of innocent passage. In the Aegean both Greece and Turkey apply 6 nautical miles; Greece reserves the right to extend to 12, while Turkey states it would not accept a unilateral extension."
+   },
+   "map": {
+    "highlight": [
+     "Greece",
+     "Turkey"
+    ],
+    "bbox": [
+     22,
+     34.5,
+     30,
+     41
+    ]
+   },
+   "related": [
+    "ege-uyusmazliklari",
+    "mey",
+    "kita-sahanligi",
+    "transit-gecis"
+   ],
+   "sources": [
+    {
+     "label": "Territorial waters (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Territorial_waters"
+    },
+    {
+     "label": "Karasuları (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Karasuları"
+    }
+   ]
+  },
+  {
+   "slug": "transit-gecis",
+   "term": {
+    "tr": "Transit geçiş",
+    "en": "Transit passage"
+   },
+   "category": "concept",
+   "definition": {
+    "tr": "Transit geçiş, UNCLOS'un III. Bölümü'nde düzenlenen ve açık deniz ya da MEB'in bir kısmını bir başka kısmına bağlayan uluslararası seyrüsefere açık boğazlarda, gemilere ve uçaklara tanınan kesintisiz ve hızlı geçiş hakkıdır. Kıyı devleti bu geçişi durduramaz; bu yönüyle zarar vermeyen geçişten daha geniştir. Türk Boğazları'nda ise Montrö Sözleşmesi uygulanır; Türkiye UNCLOS'a taraf değildir.",
+    "en": "Transit passage, set out in Part III of UNCLOS, is the right of ships and aircraft to continuous and expeditious passage through straits used for international navigation between one part of the high seas or an EEZ and another. The coastal state cannot suspend it, which makes it broader than innocent passage. The Turkish Straits are governed by the Montreux Convention, and Turkey is not a party to UNCLOS."
+   },
+   "map": {
+    "highlight": [
+     "Singapore",
+     "Oman",
+     "Iran",
+     "Spain",
+     "Morocco"
+    ],
+    "points": [
+     {
+      "lon": 56.5,
+      "lat": 26.5,
+      "label": "Hürmüz"
+     },
+     {
+      "lon": 103.8,
+      "lat": 1.2,
+      "label": "Malakka"
+     },
+     {
+      "lon": -5.6,
+      "lat": 35.97,
+      "label": "Cebelitarık"
+     }
+    ],
+    "bbox": [
+     -12,
+     -5,
+     112,
+     45
+    ]
+   },
+   "related": [
+    "bogazlar",
+    "montro-sozlesmesi",
+    "hurmuz-bogazi",
+    "malakka-bogazi",
+    "unclos"
+   ],
+   "sources": [
+    {
+     "label": "Transit passage (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Transit_passage"
+    },
+    {
+     "label": "UNCLOS text (United Nations)",
+     "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "hinterland",
+   "term": {
+    "tr": "Hinterland (art bölge)",
+    "en": "Hinterland"
+   },
+   "category": "concept",
+   "definition": {
+    "tr": "Hinterland, Almanca'da \"arkadaki ülke\" anlamına gelir; coğrafyada bir limanın ya da kıyı şehrinin ekonomik olarak bağlı olduğu iç bölgeyi ifade eder. Bir limanın yük topladığı ve yük dağıttığı alan ne kadar geniş ve ulaşımla bağlantılıysa liman o kadar önem kazanır. Rotterdam limanının hinterlandı, Ren boyunca Almanya ve İsviçre'ye uzanır.",
+    "en": "Hinterland, German for \"land behind\", denotes in geography the inland area economically linked to a port or coastal city. The larger and better connected the area from which a port collects and to which it distributes cargo, the more important the port. The hinterland of Rotterdam stretches up the Rhine into Germany and Switzerland."
+   },
+   "map": {
+    "highlight": [
+     "Netherlands"
+    ],
+    "context": [
+     "Germany",
+     "Switzerland",
+     "Belgium",
+     "France"
+    ],
+    "points": [
+     {
+      "lon": 4.48,
+      "lat": 51.92,
+      "label": "Rotterdam"
+     }
+    ],
+    "bbox": [
+     -2,
+     44,
+     16,
+     56
+    ]
+   },
+   "related": [
+    "heartland-teorisi",
+    "orta-koridor"
+   ],
+   "sources": [
+    {
+     "label": "Hinterland (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Hinterland"
+    },
+    {
+     "label": "Hinterland (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Hinterland"
+    }
+   ]
+  },
+  {
+   "slug": "heartland-teorisi",
+   "term": {
+    "tr": "Heartland teorisi",
+    "en": "Heartland theory"
+   },
+   "category": "concept",
+   "definition": {
+    "tr": "İngiliz coğrafyacı Halford Mackinder'in 1904'te \"The Geographical Pivot of History\" makalesinde ortaya attığı kuramdır. Avrasya'nın deniz gücünün ulaşamadığı iç kısmını \"pivot alan\" ya da Heartland olarak adlandırır. 1919'da Mackinder, Doğu Avrupa'yı kontrol edenin Heartland'i, Heartland'i kontrol edenin Dünya Adası'nı, onu kontrol edenin de dünyayı yöneteceğini savundu. Kuram sonradan Soğuk Savaş stratejilerini etkilemiş, ancak tarihsel ve determinist yaklaşımı nedeniyle eleştirilmiştir. Haritadaki sınırlar yaklaşıktır.",
+    "en": "Proposed by British geographer Halford Mackinder in his 1904 paper \"The Geographical Pivot of History\", the theory calls the interior of Eurasia, out of reach of sea power, the pivot area or Heartland. In 1919 Mackinder argued that whoever rules Eastern Europe commands the Heartland, whoever rules the Heartland commands the World-Island, and whoever rules the World-Island commands the world. It influenced later Cold War strategic thinking but is criticised as deterministic. The highlighted area is approximate."
+   },
+   "map": {
+    "highlight": [
+     "Russia",
+     "Kazakhstan",
+     "Uzbekistan",
+     "Turkmenistan",
+     "Kyrgyzstan",
+     "Tajikistan",
+     "Mongolia",
+     "Belarus"
+    ],
+    "bbox": [
+     20,
+     25,
+     150,
+     78
+    ]
+   },
+   "related": [
+    "rimland",
+    "cevreleme-politikasi",
+    "hinterland"
+   ],
+   "sources": [
+    {
+     "label": "Heartland theory (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Heartland_theory"
+    }
+   ]
+  },
+  {
+   "slug": "rimland",
+   "term": {
+    "tr": "Rimland",
+    "en": "Rimland"
+   },
+   "category": "concept",
+   "definition": {
+    "tr": "Hollandalı-Amerikalı stratejist Nicholas Spykman'ın, ölümünden sonra 1944'te yayımlanan \"The Geography of the Peace\" kitabında Mackinder'e yanıt olarak geliştirdiği kavramdır. Avrasya'nın iç kısmı ile kıyıları arasındaki kuşağı (Batı Avrupa, Orta Doğu, Güney ve Doğu Asya) kapsar. Spykman'a göre Rimland'i kontrol eden Avrasya'yı, Avrasya'yı kontrol eden dünyanın kaderini yönetir. Bu görüş ABD'nin çevreleme stratejisine entelektüel zemin sağlamıştır. Haritadaki ülke seçimi yaklaşıktır.",
+    "en": "A concept developed by Dutch-American strategist Nicholas Spykman, in response to Mackinder, in \"The Geography of the Peace\" (published posthumously in 1944). It denotes the belt between Eurasia's interior and its coasts: Western Europe, the Middle East, South and East Asia. Spykman held that whoever controls the Rimland rules Eurasia, and whoever rules Eurasia controls the destinies of the world. It supplied intellectual groundwork for US containment strategy. The countries shown are an approximation."
+   },
+   "map": {
+    "highlight": [
+     "France",
+     "Germany",
+     "Poland",
+     "Turkey",
+     "Iran",
+     "Pakistan",
+     "India",
+     "Vietnam",
+     "China",
+     "South Korea",
+     "Japan"
+    ],
+    "context": [
+     "Russia"
+    ],
+    "bbox": [
+     -10,
+     0,
+     150,
+     65
+    ]
+   },
+   "related": [
+    "heartland-teorisi",
+    "cevreleme-politikasi"
+   ],
+   "sources": [
+    {
+     "label": "Rimland (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Rimland"
+    },
+    {
+     "label": "Rimland (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Rimland"
+    }
+   ]
+  },
+  {
+   "slug": "cevreleme-politikasi",
+   "term": {
+    "tr": "Çevreleme politikası",
+    "en": "Containment"
+   },
+   "category": "concept",
+   "definition": {
+    "tr": "Çevreleme, ABD'nin Soğuk Savaş'ta Sovyetler Birliği'nin nüfuzunun yayılmasını sınırlamayı amaçlayan stratejisidir. George Kennan'ın 1946 tarihli \"Uzun Telgraf\"ı ve 1947'de \"X\" imzasıyla Foreign Affairs'te yayımlanan makalesi ile kuramsallaştırılmıştır. Truman Doktrini (1947) kapsamında Türkiye ve Yunanistan'a yardım yapılmış, ardından NATO ve ikili ittifaklar kurulmuştur. Politikanın kapsamı ve sonuçları tarihçiler arasında tartışmalıdır.",
+    "en": "Containment was the US Cold War strategy of limiting the spread of Soviet influence. It was articulated in George Kennan's 1946 \"Long Telegram\" and his 1947 article published in Foreign Affairs under the signature \"X\". Under the Truman Doctrine (1947) aid went to Turkey and Greece, followed by NATO and bilateral alliances. Historians debate the policy's scope and results."
+   },
+   "map": {
+    "highlight": [
+     "Russia"
+    ],
+    "context": [
+     "Turkey",
+     "Greece",
+     "Norway",
+     "Germany",
+     "Japan",
+     "South Korea"
+    ],
+    "bbox": [
+     -10,
+     25,
+     150,
+     75
+    ]
+   },
+   "related": [
+    "heartland-teorisi",
+    "rimland",
+    "nato-madde-5",
+    "domino-teorisi"
+   ],
+   "sources": [
+    {
+     "label": "Containment (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Containment"
+    }
+   ]
+  },
+  {
+   "slug": "nufuz-alani",
+   "term": {
+    "tr": "Nüfuz alanı",
+    "en": "Sphere of influence"
+   },
+   "category": "concept",
+   "definition": {
+    "tr": "Nüfuz alanı, bir büyük gücün egemenliğini resmen kurmadan siyasi, ekonomik veya askeri üstünlüğünü sürdürdüğü bölgedir. Tarihsel örnekler arasında 1884-85 Berlin Konferansı'nın ardından Afrika'nın paylaşımı ve 1907 İngiliz-Rus Anlaşması ile İran'ın etki bölgelerine ayrılması yer alır. Kavram, küçük devletlerin kendi dış politikalarını belirleme hakkıyla çelişebildiği için tartışmalıdır.",
+    "en": "A sphere of influence is a region in which a great power holds political, economic or military predominance without formally establishing sovereignty. Historical examples include the partition of Africa after the 1884-85 Berlin Conference and the division of Persia into spheres under the 1907 Anglo-Russian Convention. The concept is contested because it can conflict with smaller states' right to set their own foreign policy."
+   },
+   "map": {
+    "highlight": [
+     "Iran",
+     "Afghanistan"
+    ],
+    "context": [
+     "Russia",
+     "United Kingdom"
+    ],
+    "bbox": [
+     20,
+     15,
+     100,
+     60
+    ]
+   },
+   "related": [
+    "sykes-picot-anlasmasi",
+    "cevreleme-politikasi",
+    "monroe-doktrini"
+   ],
+   "sources": [
+    {
+     "label": "Sphere of influence (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Sphere_of_influence"
+    }
+   ]
+  },
+  {
+   "slug": "vekalet-savasi",
+   "term": {
+    "tr": "Vekâlet savaşı",
+    "en": "Proxy war"
+   },
+   "category": "concept",
+   "definition": {
+    "tr": "Vekâlet savaşı, iki veya daha fazla gücün birbirleriyle doğrudan savaşmak yerine, üçüncü tarafların çatışmasını para, silah, eğitim veya siyasi destekle yönlendirdiği savaştır. Soğuk Savaş'ta Angola, Afganistan ve Vietnam gibi çatışmalar sıkça bu kavramla anılır. Bir çatışmanın vekâlet savaşı sayılıp sayılmayacağı, yerel aktörlerin özerkliği nedeniyle sıklıkla tartışmalıdır.",
+    "en": "A proxy war is a conflict in which two or more powers, rather than fighting each other directly, steer a third party's fighting through funding, arms, training or political backing. Cold War conflicts such as those in Angola, Afghanistan and Vietnam are often described this way. Whether a given conflict counts as a proxy war is often debated, because local actors have their own agency."
+   },
+   "map": {
+    "highlight": [
+     "Angola",
+     "Afghanistan",
+     "Vietnam"
+    ],
+    "bbox": [
+     -20,
+     -40,
+     120,
+     50
+    ]
+   },
+   "related": [
+    "dondurulmus-catisma",
+    "cevreleme-politikasi",
+    "domino-teorisi"
+   ],
+   "sources": [
+    {
+     "label": "Proxy war (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Proxy_war"
+    },
+    {
+     "label": "Vekâlet savaşı (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Vekâlet_savaşı"
+    }
+   ]
+  },
+  {
+   "slug": "dondurulmus-catisma",
+   "term": {
+    "tr": "Dondurulmuş çatışma",
+    "en": "Frozen conflict"
+   },
+   "category": "concept",
+   "definition": {
+    "tr": "Dondurulmuş çatışma, silahlı çatışmaların büyük ölçüde sona erdiği ancak kalıcı bir barış anlaşması veya siyasi çözümün sağlanamadığı durumdur. Örnekler arasında 1953 ateşkesinden beri Kore Yarımadası, Moldova'nın Transdinyester bölgesi ve Gürcistan'ın Abhazya ile Güney Osetya bölgeleri sayılır. Statüsü belirsiz bölgeler de bu kavramla anılır; \"donmuş\" bir çatışma yeniden alevlenebilir.",
+    "en": "A frozen conflict is a situation in which active armed conflict has largely ended but no peace treaty or lasting political settlement has been reached. Examples include the Korean Peninsula since the 1953 armistice, Moldova's Transnistria region, and Georgia's Abkhazia and South Ossetia regions. A \"frozen\" conflict may flare up again."
+   },
+   "map": {
+    "highlight": [
+     "Moldova",
+     "Georgia",
+     "North Korea",
+     "South Korea"
+    ],
+    "points": [
+     {
+      "lon": 29.6,
+      "lat": 46.84,
+      "label": "Transdinyester"
+     },
+     {
+      "lon": 41.0,
+      "lat": 43.0,
+      "label": "Abhazya"
+     },
+     {
+      "lon": 43.97,
+      "lat": 42.22,
+      "label": "Güney Osetya"
+     },
+     {
+      "lon": 126.68,
+      "lat": 37.96,
+      "label": "Panmunjom"
+     }
+    ],
+    "bbox": [
+     20,
+     25,
+     135,
+     50
+    ]
+   },
+   "related": [
+    "tampon-bolge",
+    "vekalet-savasi",
+    "de-jure-de-facto"
+   ],
+   "sources": [
+    {
+     "label": "Frozen conflict (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Frozen_conflict"
+    }
+   ]
+  },
+  {
+   "slug": "enklav-eksklav",
+   "term": {
+    "tr": "Enklav ve eksklav",
+    "en": "Enclave and exclave"
+   },
+   "category": "concept",
+   "definition": {
+    "tr": "Enklav, tamamen başka bir devletin ülkesiyle çevrili ülke parçasıdır. Eksklav ise bir devletin ana topraklarından ayrı kalan ve başka devletlerle çevrili bölümüdür. Aynı bölge iki açıdan da tanımlanabilir: Lesotho tümüyle Güney Afrika ile çevrilidir (enklav), Kaliningrad Rusya'nın eksklavıdır, Nahçıvan ise Azerbaycan'ın eksklavıdır.",
+    "en": "An enclave is a piece of territory entirely surrounded by the territory of another state. An exclave is a part of a state that is separated from its main territory and surrounded by other states. The same territory can be both: Lesotho is entirely surrounded by South Africa (an enclave), Kaliningrad is an exclave of Russia, and Nakhchivan is an exclave of Azerbaijan."
+   },
+   "map": {
+    "highlight": [
+     "Lesotho"
+    ],
+    "context": [
+     "Russia",
+     "Azerbaijan"
+    ],
+    "points": [
+     {
+      "lon": 20.5,
+      "lat": 54.7,
+      "label": "Kaliningrad"
+     },
+     {
+      "lon": 45.41,
+      "lat": 39.21,
+      "label": "Nahçıvan"
+     },
+     {
+      "lon": 28.2,
+      "lat": -29.6,
+      "label": "Lesotho"
+     }
+    ],
+    "bbox": [
+     -5,
+     -35,
+     55,
+     60
+    ]
+   },
+   "related": [
+    "kaliningrad",
+    "zengezur-koridoru",
+    "fergana-vadisi"
+   ],
+   "sources": [
+    {
+     "label": "Enclave and exclave (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Enclave_and_exclave"
+    }
+   ]
+  },
+  {
+   "slug": "de-jure-de-facto",
+   "term": {
+    "tr": "De jure ve de facto",
+    "en": "De jure and de facto"
+   },
+   "category": "concept",
+   "definition": {
+    "tr": "Latince \"hukuken\" ve \"fiilen\" anlamına gelen iki terimdir. De jure, hukuki olarak tanınan durumu; de facto ise gerçekte var olan durumu ifade eder. Bir yönetimin fiilen toprağı denetlemesi ile uluslararası toplumun onu tanıması farklı şeyler olabilir: örneğin Kuzey Kıbrıs'ı yalnızca Türkiye tanırken, Kosova'yı Sırbistan dahil birçok devlet tanımamaktadır ve Somaliland uluslararası alanda geniş tanınma elde etmemiştir.",
+    "en": "Latin for \"by law\" and \"in fact\". De jure describes the legally recognised situation, de facto the situation that exists in practice. A government's actual control of territory and its recognition by the international community can differ: Northern Cyprus is recognised only by Turkey, Kosovo is not recognised by several states including Serbia, and Somaliland has not gained wide international recognition."
+   },
+   "map": {
+    "highlight": [
+     "Kosovo",
+     "N. Cyprus",
+     "Somaliland"
+    ],
+    "context": [
+     "Serbia",
+     "Cyprus",
+     "Somalia"
+    ],
+    "bbox": [
+     -5,
+     -5,
+     55,
+     50
+    ]
+   },
+   "related": [
+    "dondurulmus-catisma",
+    "kibris"
+   ],
+   "sources": [
+    {
+     "label": "De jure (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/De_jure"
+    },
+    {
+     "label": "De facto (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/De_facto"
+    }
+   ],
+   "contested": true
+  },
+  {
+   "slug": "irredantizm",
+   "term": {
+    "tr": "İrredantizm",
+    "en": "Irredentism"
+   },
+   "category": "concept",
+   "definition": {
+    "tr": "İrredantizm, bir devletin ya da hareketin, etnik, dilsel veya tarihsel gerekçelerle başka bir devletin denetimindeki bir bölgeye sahip çıkmasıdır. Terim, 19. yüzyılda İtalya'da \"kurtarılmamış İtalya\" (Italia irredenta) talebinden, yani Trento ve Trieste gibi bölgelerin İtalya'ya katılması istemlerinden gelir. Büyük Macaristan ve Megali İdea gibi tarihsel akımlar da bu çerçevede anılır. Terim siyasi tartışmalarda sıklıkla suçlama aracı olarak kullanıldığından dikkatle ele alınmalıdır.",
+    "en": "Irredentism is the claim by a state or movement to territory controlled by another state on ethnic, linguistic or historical grounds. The term comes from the nineteenth-century Italian demand for \"unredeemed Italy\" (Italia irredenta), meaning the union of areas such as Trento and Trieste with Italy. Historical currents such as Greater Hungary and the Megali Idea are also discussed in this framework. The label is often used as an accusation in political debate, so it should be applied with care."
+   },
+   "map": {
+    "highlight": [
+     "Italy"
+    ],
+    "context": [
+     "Slovenia",
+     "Croatia",
+     "Austria"
+    ],
+    "points": [
+     {
+      "lon": 11.12,
+      "lat": 46.07,
+      "label": "Trento"
+     },
+     {
+      "lon": 13.78,
+      "lat": 45.65,
+      "label": "Trieste"
+     }
+    ],
+    "bbox": [
+     5,
+     41,
+     22,
+     50
+    ]
+   },
+   "related": [
+    "balkanlasma",
+    "nufuz-alani"
+   ],
+   "sources": [
+    {
+     "label": "Irredentism (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Irredentism"
+    },
+    {
+     "label": "İrredantizm (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/İrredantizm"
+    }
+   ]
+  },
+  {
+   "slug": "balkanlasma",
+   "term": {
+    "tr": "Balkanlaşma",
+    "en": "Balkanization"
+   },
+   "category": "concept",
+   "definition": {
+    "tr": "Balkanlaşma, bir bölgenin birbirine genellikle düşman, daha küçük devletlere veya birimlere bölünmesi sürecini anlatan terimdir. Adını Osmanlı'nın Balkanlar'dan çekilmesi ve ardından gelen devletleşmeden alır; 20. yüzyılda Yugoslavya'nın dağılmasıyla yeniden gündeme gelmiştir. Terim çoğunlukla küçümseyici anlam taşır ve Balkan tarihçileri tarafından bölgeyi basmakalıplaştırdığı gerekçesiyle eleştirilir.",
+    "en": "Balkanization describes the fragmentation of a region into smaller, often mutually hostile states or units. It takes its name from the Ottoman retreat from the Balkans and the state formation that followed, and returned to use with the breakup of Yugoslavia in the twentieth century. The term is mostly pejorative and is criticised by Balkan historians for stereotyping the region."
+   },
+   "map": {
+    "highlight": [
+     "Serbia",
+     "Croatia",
+     "Bosnia and Herz.",
+     "Slovenia",
+     "Montenegro",
+     "Macedonia",
+     "Kosovo",
+     "Albania"
+    ],
+    "bbox": [
+     13,
+     38,
+     30,
+     47
+    ]
+   },
+   "related": [
+    "irredantizm",
+    "dondurulmus-catisma",
+    "vestfalya-baris"
+   ],
+   "sources": [
+    {
+     "label": "Balkanization (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Balkanization"
+    },
+    {
+     "label": "Balkanlaşma (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Balkanlaşma"
+    }
+   ]
+  },
+  {
+   "slug": "finlandiyalasma",
+   "term": {
+    "tr": "Finlandiyalaştırma",
+    "en": "Finlandization"
+   },
+   "category": "concept",
+   "definition": {
+    "tr": "Finlandiyalaştırma, güçlü bir komşunun etkisiyle küçük bir devletin bağımsızlığını ve iç düzenini korurken dış politikasında o komşuya aykırı davranmaktan kaçınmasıdır. Terim, Finlandiya'nın Soğuk Savaş'ta, özellikle 1948 tarihli Dostluk, İşbirliği ve Karşılıklı Yardım Anlaşması sonrasında Sovyetler Birliği ile ilişkilerine atıfla ortaya çıkmıştır. Finlandiya bu adlandırmayı genellikle reddeder; ülke 2023'te NATO'ya katılmıştır.",
+    "en": "Finlandization is the process by which a smaller state, under the influence of a powerful neighbour, keeps its independence and internal order while avoiding foreign policy that contradicts that neighbour. The term arose from Finland's Cold War relations with the Soviet Union, especially after the 1948 Treaty of Friendship, Cooperation and Mutual Assistance. Finns have generally rejected the label; Finland joined NATO in 2023."
+   },
+   "map": {
+    "highlight": [
+     "Finland"
+    ],
+    "context": [
+     "Russia"
+    ],
+    "points": [
+     {
+      "lon": 24.94,
+      "lat": 60.17,
+      "label": "Helsinki"
+     }
+    ],
+    "bbox": [
+     5,
+     55,
+     50,
+     72
+    ]
+   },
+   "related": [
+    "nufuz-alani",
+    "tampon-bolge",
+    "nato-madde-5"
+   ],
+   "sources": [
+    {
+     "label": "Finlandization (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Finlandization"
+    }
+   ]
+  },
+  {
+   "slug": "stratejik-derinlik",
+   "term": {
+    "tr": "Stratejik derinlik",
+    "en": "Strategic depth"
+   },
+   "category": "concept",
+   "definition": {
+    "tr": "Askeri anlamda stratejik derinlik, bir devletin saldırı karşısında alan vererek zaman kazanabilme imkânıdır. Türkiye'de kavram ağırlıklı olarak Ahmet Davutoğlu'nun 2001 tarihli \"Stratejik Derinlik: Türkiye'nin Uluslararası Konumu\" kitabıyla anılır. Davutoğlu, Türkiye'nin coğrafyasının ve tarihinin ona çok bölgeli bir dış politika rolü verdiğini savunur; eleştirmenler bunu \"Yeni Osmanlıcılık\" olarak yorumlamıştır, kendisi bu nitelemeyi reddetmiştir.",
+    "en": "In military terms, strategic depth is a state's ability to trade space for time in the face of attack. In Turkey the term is chiefly associated with Ahmet Davutoğlu's 2001 book \"Stratejik Derinlik: Türkiye'nin Uluslararası Konumu\" (Strategic Depth: Turkey's International Position). Davutoğlu argues that Turkey's geography and history give it a multi-regional foreign policy role; critics have read this as \"neo-Ottomanism\", a label he has rejected."
+   },
+   "map": {
+    "highlight": [
+     "Turkey"
+    ],
+    "bbox": [
+     18,
+     30,
+     50,
+     46
+    ]
+   },
+   "related": [
+    "bogazlar",
+    "mavi-vatan",
+    "nufuz-alani"
+   ],
+   "sources": [
+    {
+     "label": "Strategic depth (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Strategic_depth"
+    }
+   ]
+  },
+  {
+   "slug": "monroe-doktrini",
+   "term": {
+    "tr": "Monroe Doktrini",
+    "en": "Monroe Doctrine"
+   },
+   "category": "concept",
+   "definition": {
+    "tr": "ABD Başkanı James Monroe'nun 1823'te Kongre'ye sunduğu bir mesajda ortaya koyduğu ilkedir. Avrupa devletlerinin Amerika kıtalarında yeni sömürge kurmasına veya mevcut bağımsız devletlere müdahale etmesine karşı çıkar. Sonraki yüzyılda ABD müdahalelerini meşrulaştırmak için genişletilmiş yorumları (Roosevelt Ek'i gibi) kullanılmış, bu yorumlar Latin Amerika'da yaygın biçimde eleştirilmiştir.",
+    "en": "The principle set out in US President James Monroe's 1823 message to Congress opposed new European colonisation in the Americas and European interference with independent states there. In the following century expanded readings, such as the Roosevelt Corollary, were used to justify US interventions, and these have been widely criticised in Latin America."
+   },
+   "map": {
+    "highlight": [
+     "United States of America"
+    ],
+    "points": [
+     {
+      "lon": -77.04,
+      "lat": 38.9,
+      "label": "Washington"
+     }
+    ],
+    "bbox": [
+     -130,
+     -58,
+     -30,
+     55
+    ]
+   },
+   "related": [
+    "nufuz-alani",
+    "cevreleme-politikasi"
+   ],
+   "sources": [
+    {
+     "label": "Monroe Doctrine (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Monroe_Doctrine"
+    },
+    {
+     "label": "Monroe Doktrini (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Monroe_Doktrini"
+    }
+   ]
+  },
+  {
+   "slug": "denge-siyaseti",
+   "term": {
+    "tr": "Güç dengesi siyaseti",
+    "en": "Balance of power"
+   },
+   "category": "concept",
+   "definition": {
+    "tr": "Güç dengesi, hiçbir devletin ya da ittifakın diğerlerine üstünlük kuramaması için güçlerin dengelenmesini hedefleyen kuram ve politikadır. 1815 Viyana Kongresi sonrası Avrupa Uyumu bu anlayışın tarihsel örneği sayılır. Gerçekçi uluslararası ilişkiler kuramının temel kavramlarından biridir; eleştirmenler dengenin savaşları önlemekten çok sürdürebildiğini savunur.",
+    "en": "Balance of power is a theory and policy aiming to keep power distributed so that no state or alliance dominates the others. The Concert of Europe after the 1815 Congress of Vienna is a classic historical example. It is a core concept of realist international relations theory; critics argue that balancing can sustain wars as much as prevent them."
+   },
+   "map": {
+    "highlight": [
+     "Austria"
+    ],
+    "context": [
+     "United Kingdom",
+     "France",
+     "Russia",
+     "Germany"
+    ],
+    "points": [
+     {
+      "lon": 16.37,
+      "lat": 48.21,
+      "label": "Viyana"
+     }
+    ],
+    "bbox": [
+     -12,
+     35,
+     45,
+     62
+    ]
+   },
+   "related": [
+    "vestfalya-baris",
+    "nufuz-alani",
+    "cevreleme-politikasi"
+   ],
+   "sources": [
+    {
+     "label": "Balance of power (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Balance_of_power_(international_relations)"
+    }
+   ]
+  },
+  {
+   "slug": "domino-teorisi",
+   "term": {
+    "tr": "Domino teorisi",
+    "en": "Domino theory"
+   },
+   "category": "concept",
+   "definition": {
+    "tr": "Domino teorisi, bir ülkenin komünist yönetime geçmesinin komşularını da zincirleme biçimde sürükleyeceği varsayımıdır. ABD Başkanı Eisenhower 1954'te Hindiçini için \"devrilen domino taşları\" benzetmesini kullandı ve kuram ABD'nin Vietnam'a müdahalesini gerekçelendirmede rol oynadı. Eleştirmenler, kuramın yerel dinamikleri göz ardı ettiğini ve Vietnam'ın düşüşünün bölgesel bir zincirleme etkiye yol açmadığını belirtir.",
+    "en": "The domino theory holds that if one country came under communist rule, its neighbours would follow in a chain reaction. US President Eisenhower used the \"falling dominoes\" image about Indochina in 1954, and the theory helped justify US involvement in Vietnam. Critics say it ignored local dynamics, and that the fall of South Vietnam did not produce the predicted regional chain reaction."
+   },
+   "map": {
+    "highlight": [
+     "Vietnam",
+     "Laos",
+     "Cambodia",
+     "Thailand",
+     "Myanmar"
+    ],
+    "bbox": [
+     90,
+     -10,
+     125,
+     28
+    ]
+   },
+   "related": [
+    "cevreleme-politikasi",
+    "vekalet-savasi"
+   ],
+   "sources": [
+    {
+     "label": "Domino theory (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Domino_theory"
+    },
+    {
+     "label": "Domino teorisi (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Domino_teorisi"
+    }
+   ]
+  },
+  {
+   "slug": "mavi-vatan",
+   "term": {
+    "tr": "Mavi Vatan",
+    "en": "Blue Homeland (Mavi Vatan)"
+   },
+   "category": "place",
+   "definition": {
+    "tr": "Mavi Vatan, ilk kez 2006'da Tuğamiral Cem Gürdeniz tarafından dile getirilen, Türk deniz kuvvetleri çevrelerinde geliştirilen bir deniz doktrini ve deniz yetki alanı iddiası kavramıdır. Karadeniz, Ege ve Doğu Akdeniz'de Türkiye'nin karasuları, kıta sahanlığı ve MEB hak iddialarını kapsar; Türkiye, adaların anakara kıyılarını kesen tam yetki alanı doğurmaması gerektiğini ve hakkaniyet ilkesinin uygulanmasını savunur. Yunanistan ve Kıbrıs Cumhuriyeti ile AB, bu iddiaların UNCLOS ve adaların hakları ile bağdaşmadığını ileri sürer ve alanı tanımaz. 2019'da Türkiye-Libya deniz yetki alanları mutabakatı da Yunanistan, Kıbrıs, Mısır ve AB tarafından itirazla karşılanmıştır.",
+    "en": "Mavi Vatan (Blue Homeland) is a Turkish naval doctrine and maritime claim concept, first voiced in 2006 by Rear Admiral Cem Gürdeniz and developed in naval circles. It covers Turkey's claims to territorial waters, continental shelf and EEZ in the Black Sea, the Aegean and the Eastern Mediterranean; Turkey argues that islands should not generate full zones cutting off mainland coasts and that equity should apply. Greece, the Republic of Cyprus and the EU dispute these claims, holding that they conflict with UNCLOS and with the maritime rights of islands. The 2019 Turkey-Libya maritime memorandum was likewise objected to by Greece, Cyprus, Egypt and the EU."
+   },
+   "map": {
+    "highlight": [
+     "Turkey"
+    ],
+    "context": [
+     "Greece",
+     "Cyprus",
+     "N. Cyprus",
+     "Libya",
+     "Egypt"
+    ],
+    "bbox": [
+     19,
+     30,
+     42,
+     44
+    ]
+   },
+   "related": [
+    "ege-uyusmazliklari",
+    "mey",
+    "kita-sahanligi",
+    "kibris",
+    "unclos"
+   ],
+   "sources": [
+    {
+     "label": "Blue Homeland (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Blue_Homeland"
+    },
+    {
+     "label": "Mavi Vatan (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Mavi_Vatan"
+    }
+   ],
+   "contested": true
+  },
+  {
+   "slug": "zengezur-koridoru",
+   "term": {
+    "tr": "Zengezur koridoru",
+    "en": "Zangezur corridor"
+   },
+   "category": "place",
+   "definition": {
+    "tr": "Zengezur koridoru, Ermenistan'ın güneyindeki Syunik (Zengezur) bölgesi üzerinden Azerbaycan ana karasını Nahçıvan eksklavına ve Türkiye'ye bağlaması öngörülen ulaşım hattıdır. 10 Kasım 2020 üçlü bildirisinin 9. maddesi bölgedeki tüm ulaşım bağlantılarının açılmasını ve Ermenistan'ın güvenliğini garanti etmesini öngörür; metinde \"koridor\" sözcüğü geçmez. Azerbaycan ve Türkiye engelsiz bir geçiş savunur; Ermenistan ise egemenliğini ve sınır denetimini koruyan, karşılıklı bir yol açılımı (\"Barış Kavşağı\") ister. Ağustos 2025'te Washington'da yapılan bir toplantıda, Ermenistan egemenliğinde ABD destekli bir güzergâh (TRIPP) üzerinde anlaşıldı.",
+    "en": "The Zangezur corridor is a proposed transport route through Syunik province in southern Armenia that would link mainland Azerbaijan with its Nakhchivan exclave and on to Turkey. Article 9 of the 10 November 2020 trilateral statement calls for unblocking all transport links in the region and for Armenia to guarantee their security; the text does not use the word \"corridor\". Azerbaijan and Turkey favour unimpeded transit; Armenia wants reciprocal routes under its own sovereignty and border control (the \"Crossroads of Peace\" initiative). In August 2025 a meeting in Washington produced an agreement on a US-backed route (TRIPP) under Armenian sovereignty."
+   },
+   "map": {
+    "highlight": [
+     "Armenia",
+     "Azerbaijan"
+    ],
+    "context": [
+     "Turkey",
+     "Iran",
+     "Georgia"
+    ],
+    "points": [
+     {
+      "lon": 46.24,
+      "lat": 38.9,
+      "label": "Meğri"
+     },
+     {
+      "lon": 45.41,
+      "lat": 39.21,
+      "label": "Nahçıvan"
+     },
+     {
+      "lon": 46.4,
+      "lat": 39.2,
+      "label": "Syunik"
+     }
+    ],
+    "bbox": [
+     40,
+     37,
+     52,
+     42
+    ]
+   },
+   "related": [
+    "enklav-eksklav",
+    "orta-koridor",
+    "karabag"
+   ],
+   "sources": [
+    {
+     "label": "Zangezur corridor (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Zangezur_corridor"
+    },
+    {
+     "label": "Zengezur Koridoru (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Zengezur_Koridoru"
+    }
+   ],
+   "contested": true
+  },
+  {
+   "slug": "orta-koridor",
+   "term": {
+    "tr": "Orta Koridor",
+    "en": "Middle Corridor"
+   },
+   "category": "place",
+   "definition": {
+    "tr": "Orta Koridor (Trans-Hazar Uluslararası Taşımacılık Güzergâhı), Çin'i Kazakistan, Hazar Denizi, Azerbaycan, Gürcistan ve Türkiye üzerinden Avrupa'ya bağlayan kara-deniz-demiryolu ticaret hattıdır. Rusya üzerinden geçen kuzey güzergâhına alternatif olarak öne çıkar. Bakü-Tiflis-Kars demiryolu hattı 2017'de açılmıştır. Hattın kapasitesi altyapı ve Hazar'daki gemi sayısıyla sınırlıdır.",
+    "en": "The Middle Corridor (Trans-Caspian International Transport Route) is a land, sea and rail trade route linking China to Europe through Kazakhstan, the Caspian Sea, Azerbaijan, Georgia and Turkey. It is promoted as an alternative to the northern route through Russia. The Baku-Tbilisi-Kars railway opened in 2017. Capacity is limited by infrastructure and shipping across the Caspian."
+   },
+   "map": {
+    "highlight": [
+     "Kazakhstan",
+     "Azerbaijan",
+     "Georgia",
+     "Turkey"
+    ],
+    "context": [
+     "Turkmenistan",
+     "Uzbekistan",
+     "Armenia",
+     "Russia"
+    ],
+    "points": [
+     {
+      "lon": 51.2,
+      "lat": 43.65,
+      "label": "Aktau"
+     },
+     {
+      "lon": 49.87,
+      "lat": 40.41,
+      "label": "Bakü"
+     },
+     {
+      "lon": 44.8,
+      "lat": 41.7,
+      "label": "Tiflis"
+     },
+     {
+      "lon": 43.09,
+      "lat": 40.6,
+      "label": "Kars"
+     }
+    ],
+    "bbox": [
+     30,
+     36,
+     72,
+     50
+    ]
+   },
+   "related": [
+    "hinterland",
+    "zengezur-koridoru",
+    "kusak-ve-yol",
+    "kuzey-guney-koridoru",
+    "turk-devletleri-teskilati"
+   ],
+   "sources": [
+    {
+     "label": "Middle Corridor (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Middle_Corridor"
+    }
+   ]
+  },
+  {
+   "slug": "suwalki-koridoru",
+   "term": {
+    "tr": "Suwałki koridoru",
+    "en": "Suwałki Gap"
+   },
+   "category": "place",
+   "definition": {
+    "tr": "Suwałki koridoru (boşluğu), Polonya-Litvanya sınırı boyunca uzanan yaklaşık 65 km'lik karayolu şeridini ifade eder; bir yanda Rusya'nın Kaliningrad bölgesi, öteki yanda Belarus bulunur. Baltık ülkelerini kara yoluyla NATO'nun geri kalanına bağlayan tek hat olduğu için NATO planlamacılarının sıkça tartıştığı bir kırılganlık noktasıdır. Bölgeye ilişkin senaryolar analistler arasında tartışmalıdır.",
+    "en": "The Suwałki Gap (or corridor) is the roughly 65 km stretch along the Poland-Lithuania border, with Russia's Kaliningrad region on one side and Belarus on the other. As the only land link between the Baltic states and the rest of NATO, it is often discussed by planners as a vulnerability. Scenarios involving the area are debated among analysts."
+   },
+   "map": {
+    "highlight": [
+     "Poland",
+     "Lithuania"
+    ],
+    "context": [
+     "Belarus",
+     "Russia",
+     "Latvia"
+    ],
+    "points": [
+     {
+      "lon": 22.93,
+      "lat": 54.1,
+      "label": "Suwałki"
+     },
+     {
+      "lon": 20.5,
+      "lat": 54.7,
+      "label": "Kaliningrad"
+     }
+    ],
+    "bbox": [
+     15,
+     51,
+     32,
+     58
+    ]
+   },
+   "related": [
+    "kaliningrad",
+    "nato-madde-5",
+    "enklav-eksklav"
+   ],
+   "sources": [
+    {
+     "label": "Suwałki Gap (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Suwa%C5%82ki_Gap"
+    }
+   ]
+  },
+  {
+   "slug": "bogazlar",
+   "term": {
+    "tr": "Türk Boğazları",
+    "en": "Turkish Straits"
+   },
+   "category": "place",
+   "definition": {
+    "tr": "İstanbul Boğazı, Marmara Denizi ve Çanakkale Boğazı'ndan oluşan, Karadeniz'i Ege ve Akdeniz'e bağlayan su yoludur. Her iki boğaz da Türkiye'nin ülkesi içinde yer alır; geçiş rejimi 1936 Montrö Sözleşmesi ile belirlenir. Karadeniz kıyıdaşı ülkelerin (Ukrayna, Rusya, Romanya, Bulgaristan, Gürcistan) denizaşırı ticaretinin önemli bir bölümü boğazlardan geçer.",
+    "en": "The Istanbul Strait (Bosporus), the Sea of Marmara and the Çanakkale Strait (Dardanelles) form the waterway linking the Black Sea to the Aegean and Mediterranean. Both straits lie wholly within Turkish territory, and the passage regime is set by the 1936 Montreux Convention. A significant share of the seaborne trade of Black Sea states (Ukraine, Russia, Romania, Bulgaria, Georgia) passes through them."
+   },
+   "map": {
+    "highlight": [
+     "Turkey"
+    ],
+    "context": [
+     "Bulgaria",
+     "Greece",
+     "Romania",
+     "Ukraine",
+     "Russia",
+     "Georgia"
+    ],
+    "points": [
+     {
+      "lon": 29.0,
+      "lat": 41.1,
+      "label": "İstanbul Boğazı"
+     },
+     {
+      "lon": 26.4,
+      "lat": 40.15,
+      "label": "Çanakkale Boğazı"
+     }
+    ],
+    "bbox": [
+     22,
+     38,
+     35,
+     44
+    ]
+   },
+   "related": [
+    "montro-sozlesmesi",
+    "transit-gecis",
+    "karasulari"
+   ],
+   "sources": [
+    {
+     "label": "Turkish Straits (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Turkish_Straits"
+    },
+    {
+     "label": "Türk Boğazları (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Türk_Boğazları"
+    }
+   ]
+  },
+  {
+   "slug": "fergana-vadisi",
+   "term": {
+    "tr": "Fergana Vadisi",
+    "en": "Fergana Valley"
+   },
+   "category": "place",
+   "definition": {
+    "tr": "Özbekistan, Kırgızistan ve Tacikistan arasında paylaşılan, Orta Asya'nın en yoğun nüfuslu ve verimli vadilerinden biridir. Sınırlar 1920'ler ve 1930'larda Sovyet yönetimi altında çizilmiştir; bu nedenle vadide birkaç enklav ve karmaşık sınır hatları bulunur. Kırgızistan-Tacikistan sınırında 2021 ve 2022'de çatışmalar yaşanmış; 31 Mart 2025'te üç ülke Hocent'te sınır uyuşmazlıklarının çözümünü hızlandırmayı amaçlayan bir antlaşma imzalamıştır.",
+    "en": "The valley shared by Uzbekistan, Kyrgyzstan and Tajikistan is among Central Asia's most densely populated and fertile areas. Borders were drawn under Soviet rule in the 1920s and 1930s, leaving several enclaves and complex boundary lines. Clashes occurred on the Kyrgyz-Tajik border in 2021 and 2022; on 31 March 2025 the three states signed the Treaty of Khujand, intended to speed up the settlement of border disputes."
+   },
+   "map": {
+    "highlight": [
+     "Uzbekistan",
+     "Kyrgyzstan",
+     "Tajikistan"
+    ],
+    "context": [
+     "Kazakhstan"
+    ],
+    "points": [
+     {
+      "lon": 71.78,
+      "lat": 40.38,
+      "label": "Fergana"
+     },
+     {
+      "lon": 72.34,
+      "lat": 40.78,
+      "label": "Andican"
+     },
+     {
+      "lon": 72.8,
+      "lat": 40.53,
+      "label": "Oş"
+     },
+     {
+      "lon": 69.62,
+      "lat": 40.28,
+      "label": "Hocent"
+     }
+    ],
+    "bbox": [
+     65,
+     37,
+     80,
+     44
+    ]
+   },
+   "related": [
+    "enklav-eksklav",
+    "dondurulmus-catisma",
+    "sio"
+   ],
+   "sources": [
+    {
+     "label": "Fergana Valley (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Fergana_Valley"
+    },
+    {
+     "label": "Fergana Vadisi (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Fergana_Vadisi"
+    }
+   ]
+  },
+  {
+   "slug": "kuzey-deniz-yolu",
+   "term": {
+    "tr": "Kuzey Deniz Yolu",
+    "en": "Northern Sea Route"
+   },
+   "category": "place",
+   "definition": {
+    "tr": "Kuzey Deniz Yolu, Rusya'nın Arktik kıyısı boyunca Kara Boğazı'ndan Bering Boğazı'na uzanan deniz yoludur. Buzulların erimesiyle Asya ile Avrupa arasındaki mesafeyi kısaltma potansiyeli taşır. Rusya, buzla kaplı sularla ilgili UNCLOS 234. madde uyarınca izin ve düzenleme yetkisi ileri sürer; ABD gibi bazı devletler bu rejimin bazı yönlerine itiraz eder.",
+    "en": "The Northern Sea Route runs along Russia's Arctic coast from the Kara Strait to the Bering Strait. Melting ice gives it potential to shorten distances between Asia and Europe. Russia asserts permit and regulatory authority under Article 234 of UNCLOS, concerning ice-covered waters; some states, including the United States, dispute aspects of this regime."
+   },
+   "map": {
+    "highlight": [
+     "Russia"
+    ],
+    "context": [
+     "Norway",
+     "Finland",
+     "Canada",
+     "United States of America"
+    ],
+    "points": [
+     {
+      "lon": 58,
+      "lat": 70,
+      "label": "Kara Boğazı"
+     },
+     {
+      "lon": 33.08,
+      "lat": 68.97,
+      "label": "Murmansk"
+     },
+     {
+      "lon": 170.27,
+      "lat": 69.7,
+      "label": "Pevek"
+     }
+    ],
+    "bbox": [
+     20,
+     60,
+     180,
+     82
+    ]
+   },
+   "related": [
+    "svalbard-antlasmasi",
+    "transit-gecis",
+    "mey",
+    "unclos"
+   ],
+   "sources": [
+    {
+     "label": "Northern Sea Route (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Northern_Sea_Route"
+    }
+   ]
+  },
+  {
+   "slug": "dokuz-cizgi-hatti",
+   "term": {
+    "tr": "Dokuz-çizgi hattı",
+    "en": "Nine-dash line"
+   },
+   "category": "place",
+   "definition": {
+    "tr": "Dokuz-çizgi hattı, Çin'in Güney Çin Denizi'nin büyük bölümünü kapsayan ve haritalarında gösterdiği U biçimli çizgidir. Kökeni, Çin Cumhuriyeti'nin 1947'de yayımladığı on bir çizgili haritaya dayanır; Çin Halk Cumhuriyeti 1950'lerin başında dokuz çizgili sürümü benimsemiştir. Hattın tam hukuki anlamı Çin tarafından açıklanmamıştır. 2016'da UNCLOS kapsamında Filipinler'in açtığı davada kurulan tahkim mahkemesi, hat içindeki kaynaklar üzerinde tarihsel hak iddiasının hukuki dayanağı olmadığına hükmetmiş; Çin ve Tayvan kararı reddetmiştir. Vietnam, Filipinler, Malezya ve Endonezya ise hattın kendi deniz yetki alanlarıyla çeliştiğini belirtir.",
+    "en": "The nine-dash line is a U-shaped line appearing on Chinese maps that encloses most of the South China Sea. It derives from an eleven-dash map issued by the Republic of China in 1947; the People's Republic adopted a nine-dash version in the early 1950s. China has not clarified its exact legal meaning. In 2016 an arbitral tribunal under UNCLOS, in a case brought by the Philippines, found no legal basis for historic rights over resources within the line; China and Taiwan rejected the ruling. Vietnam, the Philippines, Malaysia and Indonesia state that the line conflicts with their maritime zones."
+   },
+   "map": {
+    "highlight": [
+     "China",
+     "Taiwan"
+    ],
+    "context": [
+     "Vietnam",
+     "Philippines",
+     "Malaysia",
+     "Indonesia",
+     "Brunei"
+    ],
+    "points": [
+     {
+      "lon": 112.0,
+      "lat": 16.5,
+      "label": "Paracel"
+     },
+     {
+      "lon": 114.0,
+      "lat": 10.0,
+      "label": "Spratly"
+     }
+    ],
+    "bbox": [
+     100,
+     -2,
+     125,
+     25
+    ]
+   },
+   "related": [
+    "mey",
+    "unclos",
+    "kita-sahanligi",
+    "malakka-bogazi"
+   ],
+   "sources": [
+    {
+     "label": "Nine-dash line (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Nine-dash_line"
+    },
+    {
+     "label": "PCA Case 2013-19 (South China Sea Arbitration)",
+     "url": "https://pca-cpa.org/en/cases/7/"
+    }
+   ],
+   "contested": true
+  },
+  {
+   "slug": "hurmuz-bogazi",
+   "term": {
+    "tr": "Hürmüz Boğazı",
+    "en": "Strait of Hormuz"
+   },
+   "category": "place",
+   "definition": {
+    "tr": "Hürmüz Boğazı, kuzeyde İran ile güneyde Umman'ın Musandam Yarımadası arasında yer alan ve Basra Körfezi'ni Umman Körfezi'ne bağlayan boğazdır. En dar yerinde yaklaşık 21 deniz mili genişliğindedir. Deniz yoluyla taşınan petrolün önemli bir bölümü buradan geçer. İran UNCLOS'u onaylamamıştır ve yabancı savaş gemilerinin geçişine izin şartı getirir; ABD ve birçok devlet transit geçiş hakkının geçerli olduğunu savunur.",
+    "en": "The Strait of Hormuz lies between Iran to the north and Oman's Musandam Peninsula to the south, linking the Persian Gulf to the Gulf of Oman. It is about 21 nautical miles wide at its narrowest. A significant share of seaborne oil passes through it. Iran has not ratified UNCLOS and requires permission for foreign warships, whereas the United States and many other states maintain that a right of transit passage applies."
+   },
+   "map": {
+    "highlight": [
+     "Iran",
+     "Oman"
+    ],
+    "context": [
+     "United Arab Emirates",
+     "Saudi Arabia",
+     "Iraq",
+     "Kuwait",
+     "Qatar",
+     "Pakistan"
+    ],
+    "points": [
+     {
+      "lon": 56.5,
+      "lat": 26.5,
+      "label": "Hürmüz"
+     }
+    ],
+    "bbox": [
+     46,
+     22,
+     64,
+     32
+    ]
+   },
+   "related": [
+    "transit-gecis",
+    "unclos",
+    "malakka-bogazi",
+    "bab-ul-mendep"
+   ],
+   "sources": [
+    {
+     "label": "Strait of Hormuz (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Strait_of_Hormuz"
+    },
+    {
+     "label": "Hürmüz Boğazı (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Hürmüz_Boğazı"
+    }
+   ]
+  },
+  {
+   "slug": "suvey-kanali",
+   "term": {
+    "tr": "Süveyş Kanalı",
+    "en": "Suez Canal"
+   },
+   "category": "place",
+   "definition": {
+    "tr": "1869'da açılan Süveyş Kanalı, Port Said'de Akdeniz'i Süveyş'te Kızıldeniz'e bağlayan, Mısır'ın toprağındaki yapay su yoludur. Mısır 1956'da kanalı millileştirmiş, bu da Süveyş Krizi'ne yol açmıştır. Kanalın geçiş rejimi 1888 İstanbul Sözleşmesi ile güvence altına alınmıştır; kanal bugün Mısır'daki Süveyş Kanalı Otoritesi tarafından işletilir.",
+    "en": "Opened in 1869, the Suez Canal is an artificial waterway on Egyptian territory linking the Mediterranean at Port Said with the Red Sea at Suez. Egypt nationalised it in 1956, which led to the Suez Crisis. Its passage regime is guaranteed by the 1888 Convention of Constantinople, and the canal is operated today by Egypt's Suez Canal Authority."
+   },
+   "map": {
+    "highlight": [
+     "Egypt"
+    ],
+    "context": [
+     "Israel",
+     "Saudi Arabia",
+     "Libya",
+     "Sudan"
+    ],
+    "points": [
+     {
+      "lon": 32.3,
+      "lat": 31.26,
+      "label": "Port Said"
+     },
+     {
+      "lon": 32.55,
+      "lat": 29.97,
+      "label": "Süveyş"
+     }
+    ],
+    "bbox": [
+     24,
+     22,
+     44,
+     34
+    ]
+   },
+   "related": [
+    "bab-ul-mendep",
+    "transit-gecis",
+    "bogazlar"
+   ],
+   "sources": [
+    {
+     "label": "Suez Canal (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Suez_Canal"
+    },
+    {
+     "label": "Süveyş Kanalı (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Süveyş_Kanalı"
+    }
+   ]
+  },
+  {
+   "slug": "malakka-bogazi",
+   "term": {
+    "tr": "Malakka Boğazı",
+    "en": "Strait of Malacca"
+   },
+   "category": "place",
+   "definition": {
+    "tr": "Malakka Boğazı, Malay Yarımadası ile Sumatra adası arasında Hint Okyanusu'nu Pasifik'e bağlayan dar bir deniz yoludur. Kıyıdaş devletler Endonezya, Malezya ve Singapur'dur. Çin'in enerji ithalatının büyük bölümü buradan geçtiği için 2003'te dönemin Çin lideri Hu Jintao'nun dile getirdiği \"Malakka ikilemi\" ifadesi sık kullanılır.",
+    "en": "The Strait of Malacca is a narrow waterway between the Malay Peninsula and the island of Sumatra, linking the Indian Ocean to the Pacific. Its littoral states are Indonesia, Malaysia and Singapore. Because much of China's energy imports pass through it, the phrase \"Malacca dilemma\", voiced by then Chinese leader Hu Jintao in 2003, is widely used."
+   },
+   "map": {
+    "highlight": [
+     "Indonesia",
+     "Malaysia",
+     "Singapore"
+    ],
+    "context": [
+     "Thailand"
+    ],
+    "points": [
+     {
+      "lon": 103.85,
+      "lat": 1.29,
+      "label": "Singapur"
+     },
+     {
+      "lon": 102.25,
+      "lat": 2.19,
+      "label": "Malakka"
+     }
+    ],
+    "bbox": [
+     92,
+     -6,
+     112,
+     10
+    ]
+   },
+   "related": [
+    "transit-gecis",
+    "dokuz-cizgi-hatti",
+    "hurmuz-bogazi"
+   ],
+   "sources": [
+    {
+     "label": "Strait of Malacca (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Strait_of_Malacca"
+    },
+    {
+     "label": "Malakka Boğazı (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Malakka_Boğazı"
+    }
+   ]
+  },
+  {
+   "slug": "bab-ul-mendep",
+   "term": {
+    "tr": "Bab-ül Mendep Boğazı",
+    "en": "Bab-el-Mandeb"
+   },
+   "category": "place",
+   "definition": {
+    "tr": "Bab-ül Mendep, Arap Yarımadası'ndaki Yemen ile Afrika Boynuzu'ndaki Cibuti ve Eritre arasında Kızıldeniz'i Aden Körfezi'ne bağlayan boğazdır. Süveyş Kanalı'na giden ve gelen deniz trafiği için zorunlu bir geçiştir. Kasım 2023'ten itibaren Yemen'deki Husilerin ticari gemilere yönelik saldırıları nedeniyle birçok şirket gemilerini Ümit Burnu üzerinden yönlendirmiştir.",
+    "en": "Bab-el-Mandeb is the strait between Yemen on the Arabian Peninsula and Djibouti and Eritrea in the Horn of Africa, connecting the Red Sea to the Gulf of Aden. It is a necessary passage for shipping to and from the Suez Canal. Since November 2023, attacks on commercial ships by the Houthis in Yemen have led many shipping companies to reroute around the Cape of Good Hope."
+   },
+   "map": {
+    "highlight": [
+     "Yemen",
+     "Djibouti",
+     "Eritrea"
+    ],
+    "context": [
+     "Saudi Arabia",
+     "Somalia",
+     "Ethiopia",
+     "Egypt",
+     "Sudan"
+    ],
+    "points": [
+     {
+      "lon": 43.33,
+      "lat": 12.58,
+      "label": "Bab-ül Mendep"
+     }
+    ],
+    "bbox": [
+     32,
+     5,
+     56,
+     20
+    ]
+   },
+   "related": [
+    "suvey-kanali",
+    "transit-gecis",
+    "hurmuz-bogazi"
+   ],
+   "sources": [
+    {
+     "label": "Bab-el-Mandeb (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Bab-el-Mandeb"
+    },
+    {
+     "label": "Bab-ül Mendep (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Babülmendep_Boğazı"
+    }
+   ]
+  },
+  {
+   "slug": "karabag",
+   "term": {
+    "tr": "Karabağ",
+    "en": "Nagorno-Karabakh"
+   },
+   "category": "place",
+   "definition": {
+    "tr": "Karabağ, uluslararası hukukta Azerbaycan topraklarının parçası sayılan; 2023'e kadar nüfusunun çoğunluğu Ermeni olan dağlık bölgedir. 1988'de başlayan çatışma 1994 ateşkesiyle sona ermiş, Ermeni güçler bölgeyi ve çevredeki yedi rayonu denetlemiş, kendini ilan eden \"Dağlık Karabağ/Artsakh Cumhuriyeti\" ise hiçbir BM üyesince, Ermenistan dahil, tanınmamıştır. 27 Eylül-10 Kasım 2020 savaşı sonucu Azerbaycan çevre bölgeleri ve Karabağ'ın bir bölümünü geri aldı. Eylül 2023'te Azerbaycan'ın askeri harekâtının ardından Artsakh yönetimi 1 Ocak 2024'te feshedildi ve Ermeni nüfusun büyük bölümü Ermenistan'a göç etti. Azerbaycan egemenliğin yeniden sağlandığını söyler; Ermeni tarafı ve birçok gözlemci olayı zorla yerinden etme olarak niteler.",
+    "en": "Nagorno-Karabakh is a mountainous region recognised in international law as part of Azerbaijan, whose population was majority Armenian until 2023. The conflict that began in 1988 ended in a 1994 ceasefire; Armenian forces held the region and seven surrounding districts, while the self-declared \"Republic of Artsakh\" was not recognised by any UN member, including Armenia. In the war of 27 September-10 November 2020 Azerbaijan regained the surrounding districts and part of Karabakh. After Azerbaijan's military offensive in September 2023, the Artsakh authorities were dissolved on 1 January 2024 and most of the Armenian population left for Armenia. Azerbaijan says it has restored its sovereignty; the Armenian side and many observers describe the events as forced displacement."
+   },
+   "map": {
+    "highlight": [
+     "Azerbaijan",
+     "Armenia"
+    ],
+    "context": [
+     "Turkey",
+     "Iran",
+     "Georgia",
+     "Russia"
+    ],
+    "points": [
+     {
+      "lon": 46.75,
+      "lat": 39.82,
+      "label": "Hankendi/Stepanakert"
+     },
+     {
+      "lon": 46.75,
+      "lat": 39.76,
+      "label": "Şuşa"
+     }
+    ],
+    "bbox": [
+     41,
+     37,
+     52,
+     43
+    ]
+   },
+   "related": [
+    "zengezur-koridoru",
+    "dondurulmus-catisma",
+    "de-jure-de-facto"
+   ],
+   "sources": [
+    {
+     "label": "Nagorno-Karabakh (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Nagorno-Karabakh"
+    },
+    {
+     "label": "Dağlık Karabağ (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Dağlık_Karabağ"
+    }
+   ],
+   "contested": true
+  },
+  {
+   "slug": "kibris",
+   "term": {
+    "tr": "Kıbrıs sorunu",
+    "en": "Cyprus dispute"
+   },
+   "category": "place",
+   "definition": {
+    "tr": "1960'ta bağımsız Kıbrıs Cumhuriyeti Rum ve Türk toplumlarının ortak yönetimiyle kurulmuştu; 1963-64 toplumlar arası şiddetin ardından BM barış gücü (UNFICYP) adaya konuşlandı. 1974'te Yunan cuntası destekli bir darbenin ardından Türkiye, Garanti Antlaşması'na dayanarak müdahale etti ve ada o tarihten beri fiilen bölünmüştür. Rum yönetimindeki Kıbrıs Cumhuriyeti adanın tamamında egemenlik iddia eder ve 2004'ten beri AB üyesidir; Türk tarafı 1983'te ilan edilen \"Kuzey Kıbrıs Türk Cumhuriyeti\"ni yalnızca Türkiye tanır. BM Güvenlik Konseyi 541 sayılı kararıyla bu ilanı hukuken geçersiz saymıştır. Rum tarafı müdahaleyi işgal, Türk tarafı barış harekâtı olarak niteler; BM ve Rum tarafı iki bölgeli, iki toplumlu federasyonu hedeflerken Türk tarafı ve Türkiye son yıllarda iki devletli çözümü savunmaktadır.",
+    "en": "The independent Republic of Cyprus was founded in 1960 with power shared by the Greek Cypriot and Turkish Cypriot communities; after intercommunal violence in 1963-64 a UN peacekeeping force (UNFICYP) was deployed. In 1974, following a coup backed by the Greek junta, Turkey intervened citing the Treaty of Guarantee, and the island has been de facto divided since. The internationally recognised Republic of Cyprus, under Greek Cypriot administration, claims sovereignty over the whole island and has been an EU member since 2004; the \"Turkish Republic of Northern Cyprus\", declared in 1983, is recognised only by Turkey, and UN Security Council Resolution 541 called the declaration legally invalid. The Greek Cypriot side calls the intervention an invasion and occupation, the Turkish side a peace operation. The UN and the Greek Cypriot side pursue a bizonal, bicommunal federation, while the Turkish Cypriot side and Turkey have in recent years advocated a two-state solution."
+   },
+   "map": {
+    "highlight": [
+     "Cyprus",
+     "N. Cyprus"
+    ],
+    "context": [
+     "Turkey",
+     "Syria",
+     "Lebanon",
+     "Egypt"
+    ],
+    "points": [
+     {
+      "lon": 33.36,
+      "lat": 35.17,
+      "label": "Lefkoşa/Nicosia"
+     }
+    ],
+    "bbox": [
+     31,
+     33.5,
+     37,
+     38
+    ]
+   },
+   "related": [
+    "tampon-bolge",
+    "de-jure-de-facto",
+    "dondurulmus-catisma",
+    "mavi-vatan"
+   ],
+   "sources": [
+    {
+     "label": "Cyprus dispute (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Cyprus_dispute"
+    },
+    {
+     "label": "UN Security Council Resolution 541 (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_541"
+    }
+   ],
+   "contested": true
+  },
+  {
+   "slug": "ege-uyusmazliklari",
+   "term": {
+    "tr": "Ege uyuşmazlıkları",
+    "en": "Aegean dispute"
+   },
+   "category": "place",
+   "definition": {
+    "tr": "Yunanistan ile Türkiye arasında Ege Denizi'nde karasuları genişliği (ikisi de 6 mil uygular; Yunanistan 12 mile çıkma hakkını saklı tutar, Türkiye 1995 TBMM kararıyla bunu casus belli sayacağını belirtmiştir), hava sahası (Yunanistan 10, Türkiye 6 mil tanır), kıta sahanlığı ve MEB sınırlandırması, doğu Ege adalarının silahsızlandırılması, arama-kurtarma ve uçuş bilgi bölgeleri ile bazı adacıkların egemenliği (Kardak/İmia, 1996) konularında süren anlaşmazlıklar bütünüdür. Yunanistan UNCLOS'un tüm adalara tam deniz yetki alanı tanıdığını ve sorunun Uluslararası Adalet Divanı'na götürülebileceğini savunur. Türkiye ise UNCLOS'a taraf olmadığını, hakkaniyet ilkesi ve ikili müzakere gerektiğini, adaların silahsızlandırılmasına ilişkin Lozan ve 1947 Paris hükümlerine uyulması gerektiğini söyler; Yunanistan savunma hakkını ileri sürer.",
+    "en": "The Aegean dispute is a set of disagreements between Greece and Turkey over the breadth of territorial waters (both apply 6 nautical miles; Greece reserves the right to extend to 12, which Turkey's parliament declared in 1995 would be a casus belli), airspace (Greece claims 10 nautical miles, Turkey recognises 6), delimitation of the continental shelf and EEZ, the demilitarisation of eastern Aegean islands, search-and-rescue and flight information regions, and the sovereignty of some islets (Kardak/Imia, 1996). Greece holds that UNCLOS gives all islands full maritime zones and that the matter can go to the International Court of Justice. Turkey says it is not a party to UNCLOS, that equity and bilateral negotiation are required, and that demilitarisation provisions of the Lausanne and 1947 Paris treaties must be observed; Greece invokes its right of self-defence."
+   },
+   "map": {
+    "highlight": [
+     "Greece",
+     "Turkey"
+    ],
+    "points": [
+     {
+      "lon": 27.1,
+      "lat": 37.02,
+      "label": "Kardak/İmia"
+     }
+    ],
+    "bbox": [
+     22,
+     34.5,
+     30,
+     41
+    ]
+   },
+   "related": [
+    "karasulari",
+    "kita-sahanligi",
+    "mey",
+    "mavi-vatan",
+    "lozan-antlasmasi",
+    "unclos"
+   ],
+   "sources": [
+    {
+     "label": "Aegean dispute (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Aegean_dispute"
+    }
+   ],
+   "contested": true
+  },
+  {
+   "slug": "kurt-bolgeleri",
+   "term": {
+    "tr": "Kürt bölgeleri (Kürdistan)",
+    "en": "Kurdish-populated regions (Kurdistan)"
+   },
+   "category": "place",
+   "definition": {
+    "tr": "Kürdistan, Kürtlerin çoğunlukta yaşadığı; Türkiye'nin güneydoğusu, Irak'ın kuzeyi, Suriye'nin kuzeydoğusu ve İran'ın batısına yayılan, ülkeler arasında resmî sınırı olmayan bir kültürel-coğrafi bölgeyi anlatan addır. Bu bölgelerin siyasi statüsü ülkeden ülkeye farklıdır: Irak'ta Kürdistan Bölgesi 2005 anayasasıyla tanınan federal bir bölgedir (başkent Erbil); 2017 bağımsızlık referandumu Bağdat tarafından anayasaya aykırı bulunmuştur. Suriye'nin kuzeydoğusunda özerk bir yönetim fiilen kurulmuş ve statüsü Şam yönetimiyle müzakere konusu olmuştur. Türkiye ve İran'da böyle bir özerk statü yoktur. Kürt siyasi hareketlerinin talepleri kültürel haklardan özerkliğe ve bağımsızlığa kadar değişir; ilgili devletlerin tutumları da farklıdır. Sınırlar kesindir demek yanıltıcı olur; haritadaki noktalar yalnızca örnek şehirlerdir.",
+    "en": "Kurdistan is a name for a cultural-geographic region of Kurdish-majority areas spread across southeastern Turkey, northern Iraq, northeastern Syria and western Iran, without an official border between states. The political status differs by country: in Iraq the Kurdistan Region is a federal region recognised by the 2005 constitution (capital Erbil), and its 2017 independence referendum was ruled unconstitutional by Baghdad. In northeastern Syria an autonomous administration was established de facto and its status has been under negotiation with the Damascus government. Turkey and Iran have no such autonomous arrangement. Demands of Kurdish political movements range from cultural rights to autonomy and independence, and the positions of the states concerned differ. Boundaries of the region are not agreed; the points on the map are example cities only."
+   },
+   "map": {
+    "context": [
+     "Turkey",
+     "Iraq",
+     "Syria",
+     "Iran"
+    ],
+    "points": [
+     {
+      "lon": 40.22,
+      "lat": 37.91,
+      "label": "Diyarbakır"
+     },
+     {
+      "lon": 44.01,
+      "lat": 36.19,
+      "label": "Erbil"
+     },
+     {
+      "lon": 41.22,
+      "lat": 37.05,
+      "label": "Kamışlı"
+     },
+     {
+      "lon": 47.0,
+      "lat": 35.31,
+      "label": "Sine/Sanandaj"
+     },
+     {
+      "lon": 45.72,
+      "lat": 36.76,
+      "label": "Mahabad"
+     }
+    ],
+    "bbox": [
+     35,
+     31,
+     52,
+     40
+    ]
+   },
+   "related": [
+    "sevr-antlasmasi",
+    "de-jure-de-facto",
+    "vekalet-savasi"
+   ],
+   "sources": [
+    {
+     "label": "Kurdistan (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Kurdistan"
+    },
+    {
+     "label": "Kürdistan (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Kürdistan"
+    }
+   ],
+   "contested": true
+  },
+  {
+   "slug": "kuzey-guney-koridoru",
+   "term": {
+    "tr": "Uluslararası Kuzey-Güney Ulaştırma Koridoru",
+    "en": "International North-South Transport Corridor"
+   },
+   "category": "place",
+   "definition": {
+    "tr": "Kuzey-Güney Ulaştırma Koridoru, Hindistan'ı İran, Hazar Denizi ve Rusya üzerinden Kuzey Avrupa'ya bağlamayı amaçlayan, deniz, demiryolu ve karayolunu birleştiren çok kipli ulaşım ağıdır. Hindistan, İran ve Rusya 2000 yılında bu amaçla anlaşma imzalamıştır; sonradan başka ülkeler de katılmıştır. Hattın İran-Azerbaycan-Rusya arasındaki demiryolu bağlantıları tamamlanmamış bölümler içerir.",
+    "en": "The International North-South Transport Corridor is a multimodal network of sea, rail and road routes intended to link India with Northern Europe via Iran, the Caspian Sea and Russia. India, Iran and Russia signed an agreement for it in 2000, and other states later joined. Parts of the rail links between Iran, Azerbaijan and Russia remain incomplete."
+   },
+   "map": {
+    "highlight": [
+     "India",
+     "Iran",
+     "Azerbaijan",
+     "Russia"
+    ],
+    "context": [
+     "Kazakhstan",
+     "Turkmenistan"
+    ],
+    "points": [
+     {
+      "lon": 72.88,
+      "lat": 19.07,
+      "label": "Mumbai"
+     },
+     {
+      "lon": 56.27,
+      "lat": 27.19,
+      "label": "Bender Abbas"
+     },
+     {
+      "lon": 49.6,
+      "lat": 37.28,
+      "label": "Reşt"
+     },
+     {
+      "lon": 48.04,
+      "lat": 46.35,
+      "label": "Astrahan"
+     }
+    ],
+    "bbox": [
+     45,
+     15,
+     80,
+     52
+    ]
+   },
+   "related": [
+    "orta-koridor",
+    "kusak-ve-yol",
+    "brics"
+   ],
+   "sources": [
+    {
+     "label": "INSTC (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/International_North%E2%80%93South_Transport_Corridor"
+    },
+    {
+     "label": "Kuzey-Güney Ulaştırma Koridoru (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Uluslararası_Kuzey-Güney_Ulaştırma_Koridoru"
+    }
+   ]
+  },
+  {
+   "slug": "kusak-ve-yol",
+   "term": {
+    "tr": "Kuşak ve Yol Girişimi",
+    "en": "Belt and Road Initiative"
+   },
+   "category": "place",
+   "definition": {
+    "tr": "Çin Devlet Başkanı Xi Jinping'in 2013'te Kazakistan ve Endonezya'da duyurduğu, Asya, Afrika ve Avrupa'da altyapı ve ticaret bağlantıları kurmayı amaçlayan girişimdir. Çin hükümeti bunu karşılıklı yarar sağlayan bir kalkınma işbirliği olarak sunar; eleştirmenler ise borçluluk riskleri ve Çin'in nüfuzunu artırma amacı konusunda kaygı dile getirir, bu değerlendirmeler akademik literatürde tartışmalıdır. Pire Limanı ve Gwadar gibi limanlar örnek projeler arasında sayılır.",
+    "en": "Announced by Chinese President Xi Jinping in 2013 in Kazakhstan and Indonesia, the initiative aims to build infrastructure and trade links across Asia, Africa and Europe. The Chinese government presents it as mutually beneficial development cooperation; critics raise concerns about debt risks and the extension of Chinese influence, assessments that are debated in the academic literature. Ports such as Piraeus and Gwadar are cited among example projects."
+   },
+   "map": {
+    "highlight": [
+     "China"
+    ],
+    "context": [
+     "Kazakhstan",
+     "Pakistan",
+     "Greece",
+     "Kenya"
+    ],
+    "points": [
+     {
+      "lon": 23.64,
+      "lat": 37.94,
+      "label": "Pire"
+     },
+     {
+      "lon": 62.32,
+      "lat": 25.12,
+      "label": "Gwadar"
+     },
+     {
+      "lon": 39.67,
+      "lat": -4.04,
+      "label": "Mombasa"
+     },
+     {
+      "lon": 80.0,
+      "lat": 43.5,
+      "label": "Horgos"
+     }
+    ],
+    "bbox": [
+     15,
+     -12,
+     125,
+     50
+    ]
+   },
+   "related": [
+    "orta-koridor",
+    "kuzey-guney-koridoru",
+    "brics",
+    "sio"
+   ],
+   "sources": [
+    {
+     "label": "Belt and Road Initiative (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Belt_and_Road_Initiative"
+    }
+   ]
+  },
+  {
+   "slug": "kaliningrad",
+   "term": {
+    "tr": "Kaliningrad bölgesi",
+    "en": "Kaliningrad Oblast"
+   },
+   "category": "place",
+   "definition": {
+    "tr": "Kaliningrad, Rusya Federasyonu'nun Polonya ve Litvanya ile komşu, ana topraklarından ayrı bir eksklavıdır. Eskiden Doğu Prusya'nın Königsberg kenti olan bölge 1945 Potsdam Konferansı sonrasında Sovyetler Birliği'ne verilmiş, Almanya nüfusu yerinden edilmiştir. Baltık Filosu'nun karargâhına ev sahipliği yapar ve NATO ile Rusya arasındaki gerilimlerin sık anılan bir noktasıdır.",
+    "en": "Kaliningrad Oblast is an exclave of the Russian Federation bordering Poland and Lithuania, separated from Russia's main territory. Formerly Königsberg in East Prussia, it was assigned to the Soviet Union after the 1945 Potsdam Conference, and the German population was displaced. It hosts the headquarters of Russia's Baltic Fleet and is a frequently cited point of NATO-Russia tension."
+   },
+   "map": {
+    "highlight": [
+     "Russia"
+    ],
+    "context": [
+     "Poland",
+     "Lithuania",
+     "Belarus",
+     "Latvia"
+    ],
+    "points": [
+     {
+      "lon": 20.5,
+      "lat": 54.7,
+      "label": "Kaliningrad"
+     }
+    ],
+    "bbox": [
+     12,
+     51,
+     32,
+     58
+    ]
+   },
+   "related": [
+    "enklav-eksklav",
+    "suwalki-koridoru",
+    "nato-madde-5"
+   ],
+   "sources": [
+    {
+     "label": "Kaliningrad Oblast (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Kaliningrad_Oblast"
+    },
+    {
+     "label": "Kaliningrad (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Kaliningrad"
+    }
+   ]
+  },
+  {
+   "slug": "nato-madde-5",
+   "term": {
+    "tr": "NATO Madde 5",
+    "en": "NATO Article 5"
+   },
+   "category": "org",
+   "definition": {
+    "tr": "4 Nisan 1949 tarihli Kuzey Atlantik Antlaşması'nın 5. maddesi, taraflardan birine ya da birkaçına yönelik silahlı saldırının hepsine yönelik sayılacağını ve her tarafın, gerekli gördüğü eylemi, silahlı kuvvet kullanımı dahil, yaparak yardım edeceğini belirtir. Yardımın biçimi her üye tarafından kendi takdirine bırakılmıştır. Madde bugüne kadar yalnızca bir kez, 12 Eylül 2001'de, 11 Eylül saldırıları sonrasında uygulamaya konmuştur. İttifak 2024'ten beri 32 üyelidir.",
+    "en": "Article 5 of the North Atlantic Treaty of 4 April 1949 states that an armed attack against one or more parties shall be considered an attack against them all, and that each party will assist by taking such action as it deems necessary, including the use of armed force. The form of assistance is left to each member's discretion. The article has been invoked only once, on 12 September 2001, after the 11 September attacks. The alliance has had 32 members since 2024."
+   },
+   "map": {
+    "highlight": [
+     "Albania",
+     "Belgium",
+     "Bulgaria",
+     "Canada",
+     "Croatia",
+     "Czechia",
+     "Denmark",
+     "Estonia",
+     "Finland",
+     "France",
+     "Germany",
+     "Greece",
+     "Hungary",
+     "Iceland",
+     "Italy",
+     "Latvia",
+     "Lithuania",
+     "Luxembourg",
+     "Montenegro",
+     "Netherlands",
+     "Macedonia",
+     "Norway",
+     "Poland",
+     "Portugal",
+     "Romania",
+     "Slovakia",
+     "Slovenia",
+     "Spain",
+     "Sweden",
+     "Turkey",
+     "United Kingdom",
+     "United States of America"
+    ],
+    "bbox": [
+     -170,
+     10,
+     50,
+     75
+    ]
+   },
+   "related": [
+    "cevreleme-politikasi",
+    "suwalki-koridoru",
+    "finlandiyalasma",
+    "kaliningrad"
+   ],
+   "sources": [
+    {
+     "label": "North Atlantic Treaty text (NATO)",
+     "url": "https://www.nato.int/cps/en/natohq/official_texts_17120.htm"
+    },
+    {
+     "label": "NATO (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/NATO"
+    }
+   ]
+  },
+  {
+   "slug": "turk-devletleri-teskilati",
+   "term": {
+    "tr": "Türk Devletleri Teşkilatı",
+    "en": "Organization of Turkic States"
+   },
+   "category": "org",
+   "definition": {
+    "tr": "3 Ekim 2009'da Nahçıvan Anlaşması ile \"Türk Dili Konuşan Ülkeler İşbirliği Konseyi\" olarak kurulan, Kasım 2021'de İstanbul Zirvesi'nde bugünkü adını alan hükümetlerarası kuruluştur. Tam üyeleri Azerbaycan, Kazakistan, Kırgızistan, Türkiye ve Özbekistan'dır (2019'dan beri); Macaristan (2018), Türkmenistan (2021) ve Kuzey Kıbrıs (2022; yalnızca Türkiye tarafından tanınır) gözlemcidir. Kuruluş kültürel, ekonomik ve siyasi işbirliğini hedefler; bazı eleştirmenler bunu bir nüfuz aracı olarak yorumlarken üyeler bunu reddeder.",
+    "en": "The Organization of Turkic States is an intergovernmental body founded by the Nakhchivan Agreement of 3 October 2009 as the Cooperation Council of Turkic Speaking States, and renamed at the Istanbul Summit in November 2021. Full members are Azerbaijan, Kazakhstan, Kyrgyzstan, Turkey and Uzbekistan (since 2019); Hungary (2018), Turkmenistan (2021) and Northern Cyprus (2022; recognised only by Turkey) are observers. It aims at cultural, economic and political cooperation; some critics read it as an instrument of influence, which members reject."
+   },
+   "map": {
+    "highlight": [
+     "Azerbaijan",
+     "Kazakhstan",
+     "Kyrgyzstan",
+     "Turkey",
+     "Uzbekistan"
+    ],
+    "context": [
+     "Turkmenistan",
+     "Hungary",
+     "N. Cyprus"
+    ],
+    "bbox": [
+     0,
+     25,
+     100,
+     55
+    ]
+   },
+   "related": [
+    "orta-koridor",
+    "zengezur-koridoru",
+    "sio"
+   ],
+   "sources": [
+    {
+     "label": "Organization of Turkic States (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Organization_of_Turkic_States"
+    },
+    {
+     "label": "Türk Devletleri Teşkilatı (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Türk_Devletleri_Teşkilatı"
+    }
+   ]
+  },
+  {
+   "slug": "sio",
+   "term": {
+    "tr": "Şanghay İşbirliği Örgütü (ŞİÖ)",
+    "en": "Shanghai Cooperation Organisation (SCO)"
+   },
+   "category": "org",
+   "definition": {
+    "tr": "15 Haziran 2001'de Şanghay'da Çin, Rusya, Kazakistan, Kırgızistan, Tacikistan ve Özbekistan tarafından kurulan, 1996'daki \"Şanghay Beşlisi\"nin devamı olan bölgesel güvenlik ve işbirliği örgütüdür. Hindistan ve Pakistan 2017'de, İran 2023'te, Belarus 2024'te tam üye olmuştur; 10 üyesi vardır. Türkiye 2013'ten beri diyalog ortağıdır ve tam üyelik niyetini dile getirmiştir.",
+    "en": "The Shanghai Cooperation Organisation is a regional security and cooperation body founded on 15 June 2001 in Shanghai by China, Russia, Kazakhstan, Kyrgyzstan, Tajikistan and Uzbekistan, succeeding the 1996 Shanghai Five. India and Pakistan became full members in 2017, Iran in 2023 and Belarus in 2024, bringing the total to ten. Turkey has been a dialogue partner since 2013 and has voiced an interest in full membership."
+   },
+   "map": {
+    "highlight": [
+     "China",
+     "Russia",
+     "Kazakhstan",
+     "Kyrgyzstan",
+     "Tajikistan",
+     "Uzbekistan",
+     "India",
+     "Pakistan",
+     "Iran",
+     "Belarus"
+    ],
+    "context": [
+     "Turkey"
+    ],
+    "points": [
+     {
+      "lon": 121.47,
+      "lat": 31.23,
+      "label": "Şanghay"
+     }
+    ],
+    "bbox": [
+     20,
+     5,
+     140,
+     70
+    ]
+   },
+   "related": [
+    "brics",
+    "turk-devletleri-teskilati",
+    "kusak-ve-yol",
+    "heartland-teorisi"
+   ],
+   "sources": [
+    {
+     "label": "Shanghai Cooperation Organisation (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+    },
+    {
+     "label": "Şanghay İşbirliği Örgütü (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/Şanghay_İşbirliği_Örgütü"
+    }
+   ]
+  },
+  {
+   "slug": "brics",
+   "term": {
+    "tr": "BRICS",
+    "en": "BRICS"
+   },
+   "category": "org",
+   "definition": {
+    "tr": "BRICS, Brezilya, Rusya, Hindistan ve Çin'in 2009'da ilk zirvelerini yapmasıyla başlayan, Güney Afrika'nın 2010'da katıldığı gruplaşmadır. \"BRIC\" kısaltmasını 2001'de Goldman Sachs ekonomisti Jim O'Neill ortaya atmıştır. Ocak 2024'te Mısır, Etiyopya, İran ve BAE, Ocak 2025'te Endonezya tam üye olmuştur; Suudi Arabistan davet edilmiş ancak üyeliğini açıkça doğrulamamıştır. Ekim 2024'te \"ortak ülke\" kategorisi duyurulmuş, Türkiye bu listede yer almıştır.",
+    "en": "BRICS began with the first summit of Brazil, Russia, India and China in 2009, and South Africa joined in 2010. The acronym \"BRIC\" was coined in 2001 by Goldman Sachs economist Jim O'Neill. In January 2024 Egypt, Ethiopia, Iran and the UAE became full members, and Indonesia followed in January 2025; Saudi Arabia was invited but has not publicly confirmed its membership. A \"partner country\" category was announced in October 2024, and Turkey appears on that list."
+   },
+   "map": {
+    "highlight": [
+     "Brazil",
+     "Russia",
+     "India",
+     "China",
+     "South Africa",
+     "Egypt",
+     "Ethiopia",
+     "Iran",
+     "United Arab Emirates",
+     "Indonesia"
+    ],
+    "context": [
+     "Saudi Arabia",
+     "Turkey"
+    ],
+    "bbox": [
+     -90,
+     -40,
+     150,
+     65
+    ]
+   },
+   "related": [
+    "sio",
+    "kusak-ve-yol",
+    "kuzey-guney-koridoru"
+   ],
+   "sources": [
+    {
+     "label": "BRICS (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/BRICS"
+    },
+    {
+     "label": "BRICS (Vikipedi)",
+     "url": "https://tr.wikipedia.org/wiki/BRICS"
+    }
+   ]
+  }
+ ]
+}

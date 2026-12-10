@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeopolitik Sözlük</title>
+<meta name="description" content="Jeopolitik Sözlük: antlaşmalar, kavramlar, koridorlar ve kuruluşlar için kısa, tarafsız, haritalı Türkçe-İngilizce sözlük. A short, neutral, mapped bilingual glossary of geopolitics.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="css/style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script defer src="js/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" id="skip">İçeriğe geç</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="#/" id="brand">Jeopolitik <span>Sözlük</span></a>
+    <div class="tools">
+      <button type="button" id="random" class="btn">Rastgele terim</button>
+      <button type="button" id="lang" class="btn" aria-label="Switch to English" lang="en">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap" tabindex="-1">
+  <noscript><p class="note">Bu site JavaScript gerektirir. / This site requires JavaScript.</p></noscript>
+  <section id="view-index" aria-labelledby="index-title">
+    <h1 id="index-title" class="lead-title">Jeopolitik Sözlük</h1>
+    <p id="tagline" class="lead">Jeopolitik terimlerin kısa, tarafsız ve haritalı sözlüğü.</p>
+    <div class="controls" role="search">
+      <label for="q" id="q-label" class="sr-only">Terim ara</label>
+      <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Terim ara…  ( / )">
+      <div id="filters" class="chips" role="group" aria-label="Kategori"></div>
+    </div>
+    <p id="count" class="count" role="status" aria-live="polite"></p>
+    <nav id="letters" class="letters" aria-label="Harf"></nav>
+    <div id="list"></div>
+  </section>
+  <article id="view-term" hidden></article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p id="foot-sources">Kaynaklar her madde sayfasının sonunda listelenir. Metinler Vikipedi kaynaklı bilgilere dayanır ve CC BY-SA 4.0 ile paylaşılır.</p>
+    <p id="foot-map">Haritalar gösterim amaçlıdır; vurgulanan alanlar yaklaşıktır ve hiçbir hukuki ya da siyasi görüşü ifade etmez.</p>
+    <p><span id="foot-made">Claude ile yapıldı</span> · Made with Claude · <a href="https://tugrulcan.com/" rel="noopener">tugrulcan.com</a></p>
+  </div>
+</footer>
+</body>
+</html>
